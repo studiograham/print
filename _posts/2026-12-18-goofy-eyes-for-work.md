@@ -34,7 +34,7 @@ This was a whole-fleet project. Trevor, Bob and Manny all had a hand in it, and 
 - **One plate, multi-colour.** Some characters printed in one go, with the AMS Lite switching colours as it went.
 - **Shoe-horned onto a single plate.** Some were squeezed onto one plate with barely any room to spare, even on Trevor, whose A1 Mini plate is only 180 × 180 mm.
 
-Getting them onto the printers varied too. Some models printed **straight from Bambu Handy** on my phone, with no changes at all. Others needed some **finessing in the slicer** in Bambu Studio before they were ready to go.
+Getting them onto the printers varied too. Some models printed **straight from Bambu Handy** on my phone, with no changes at all. Others needed some **finessing in Bambu Studio** before they were ready to go.
 
 <div class="callout">
 <span class="callout-label">Lesson 08</span>
