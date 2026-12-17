@@ -6,6 +6,7 @@ when: July – December 2026
 printers: [Trevor, Bob]
 filament: Whatever was loaded at the time
 colour: "#e5484d"
+card_image: /assets/photos/trevor-hotend-front.jpg
 summary: Nobody posts their failures. Here are mine, and what each one taught me.
 ---
 Six months, three printers and a lot of hours. Things have broken. None of it has stopped me for long, and each one taught me something.
@@ -34,7 +35,15 @@ After one firmware update, Bob and Trevor started failing to connect and downloa
 
 This is the big one. In December, a 40-minute print on Trevor lost first-layer adhesion. The loose print wrapped itself around the hotend heater assembly and bent it backwards.
 
+<div class="gallery">
+  <figure><img src="/assets/photos/trevor-hotend-front.jpg" alt="Trevor's hotend from the front, the heater assembly bent back and coated in white PLA"><figcaption>From the front. The heater assembly is bent back and coated in PLA.</figcaption></figure>
+  <figure><img src="/assets/photos/trevor-hotend-side.jpg" alt="Side view of the bent heater assembly with strands of PLA hanging off it"><figcaption>From the side, with strands of PLA hanging off it.</figcaption></figure>
+  <figure><img src="/assets/photos/trevor-hotend-blobs.jpg" alt="A hand holding two blobs of white and blue PLA under the damaged hotend, with the word Joy written on the photo"><figcaption>What came off it. Joy.</figcaption></figure>
+</div>
+
 Bambu's position is that the hotend is a consumable part, so it isn't covered by warranty. That's fair enough, but it means buying a new one.
+
+<figure class="photo"><img src="/assets/photos/trevor-heater-assembly.jpg" alt="The damaged heater assembly held up in the garage, with printers and shelves behind it"><figcaption>The heater assembly, out of the printer.</figcaption></figure>
 
 ## The adhesion checklist
 
