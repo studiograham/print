@@ -27,6 +27,7 @@
     <nav class="nav" aria-label="Main">
       <a href="{{ '/' | relative_url }}"{% if page.layout == "home" %} aria-current="page"{% endif %}>Log</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>The fleet</a>
+      <a href="https://shop.studiograham.net/" class="nav-out">Little Layers ↗</a>
       <a href="https://www.studiograham.net/" class="nav-out">Photography ↗</a>
     </nav>
   </div>
@@ -37,7 +38,7 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <p class="mono">Printed in a garage in Australia by Trevor, Bob &amp; Manny.</p>
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }} · <a href="https://www.studiograham.net/">studiograham.net</a></p>
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }} · <a href="https://shop.studiograham.net/">Little Layers by Murphy</a> · <a href="https://www.studiograham.net/">studiograham.net</a></p>
   </div>
 </footer>
 </body>
