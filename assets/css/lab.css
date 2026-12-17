@@ -64,7 +64,8 @@ img { max-width: 100%; height: auto; display: block; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .stack { flex: none; }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.brand-kicker { font-family: var(--mono); font-size: 13px; letter-spacing: 0.02em; color: var(--muted); display: flex; align-items: center; }
+.pipe { display: inline-block; width: 0; height: 1.1em; border-left: 1.5px solid currentColor; margin: 0 0.4em; overflow: hidden; }
 .brand-name { font-weight: 700; font-size: 26px; letter-spacing: -0.02em; margin-top: 4px; }
 .nav { display: flex; gap: 6px; flex-wrap: wrap; }
 .nav a { font-family: var(--mono); font-size: 14px; text-decoration: none; padding: 7px 12px; border: 2px solid transparent; border-radius: 999px; }
