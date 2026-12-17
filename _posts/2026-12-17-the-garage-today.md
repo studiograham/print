@@ -22,7 +22,9 @@ I find almost everything I print on **MakerWorld**, with Printables and Thingive
 
 ## On the plates
 
-The current big project is a **SpaceX build** shared between Bob and Manny: a mechanical hand, tower sections, a launch cradle and tower, a Super Heavy booster and a Starship V3. It's lots of plates, lots of parts and lots of colour changes, which is exactly what two AMS printers are for.
+The current project is a series of **shop and kitchen toys** for my daughter, so the two of us can play together over the school holidays.
+
+There was going to be a massive **SpaceX build**: a mechanical hand, tower sections, a launch cradle and tower, a Super Heavy booster and a Starship V3. It's on hold indefinitely. The rockets and the launch pad turned out to be too big and awkward to be practical.
 
 Also on the list: more Star Wars models, and a set of **12-panel balls** in two colour pairs, cyan with red and neon green with purple.
 
