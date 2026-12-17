@@ -20,10 +20,6 @@ Six months after Trevor arrived, this is where things are.
 
 I find almost everything I print on **MakerWorld**, with Printables and Thingiverse as backups. Someone else has nearly always designed the thing I want, and designed it better than I would.
 
-## The original plan worked
-
-The printer was bought for my daughter, and she's taken to it. She now runs her own little print shop selling **fidget toys and articulated dragons**.
-
 ## On the plates
 
 The current big project is a **SpaceX build** shared between Bob and Manny: a mechanical hand, tower sections, a launch cradle and tower, a Super Heavy booster and a Starship V3. It's lots of plates, lots of parts and lots of colour changes, which is exactly what two AMS printers are for.
