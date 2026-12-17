@@ -1,0 +1,44 @@
+---
+title: Printing for the school Father's Day stall
+chapter: 4
+date: 2026-12-17 20:04:00 +1100
+when: August – September 2026
+printers: [Bob, Manny]
+filament: Multi-colour PLA and Silk PLA
+colour: "#7a6cf0"
+summary: Five designs, two printers, one deadline and a Notion board to keep track of it all.
+---
+Father's Day in Australia is the first Sunday in September, and the school runs a stall where kids can buy a present for their dad (or grandad, or uncle). This year some of the stock came out of our garage.
+
+A deadline and a batch of stock meant planning it properly.
+
+## The shortlist
+
+In priority order:
+
+1. **Goofy Eyes Optimus Prime**
+2. **Goofy Eyes Darth Vader**
+3. **GameBoy clicker**
+4. **Jurassic Park clicker**
+5. **"Greatest Dad" keychain**
+
+The order mattered. If time or filament ran short, the top of the list got printed and the bottom didn't.
+
+## Splitting the work
+
+With a batch this size, routing made the difference:
+
+- **Bob** took the Goofy Eyes prints. They're the bigger, multi-colour character pieces, and that's what Bob is for.
+- **Manny** took the clickers and the keychain. Small parts, lots of them, and colour changes.
+- **Trevor** stayed on filler jobs and testing, so the AMS printers could keep running.
+
+For Bob's queue I put a thin layer of glue stick on the plate before small parts and silk PLA. Small parts have less surface area to hold on with, and one coming loose partway through can ruin the rest of the plate.
+
+## Tracking it in Notion
+
+Five designs across two printers is more than I can keep in my head. I set up a Notion database for the stall with one row per print, so I could see what was done, what was on which printer and what was still waiting.
+
+<div class="callout">
+<span class="callout-label">Lesson 04</span>
+<p>Once you have more than one printer, the hard part isn't printing. It's deciding what goes where, and writing it down.</p>
+</div>

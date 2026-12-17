@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% assign num = page.chapter | prepend: '0' | slice: -2, 2 %}
+<article class="post" style="--accent: {{ page.colour | default: '#ff6b3d' }}">
+  <header class="post-head">
+    <div class="wrap narrow">
+      <p class="eyebrow mono"><a href="{{ '/' | relative_url }}">← Log</a> · Layer {{ num }}</p>
+      <h1 class="post-title">{{ page.title }}</h1>
+      <p class="post-dek">{{ page.summary }}</p>
+      <dl class="slicer mono">
+        <div><dt>When</dt><dd>{{ page.when }}</dd></div>
+        {% if page.printers %}<div><dt>Printers</dt><dd>{{ page.printers | join: ", " }}</dd></div>{% endif %}
+        {% if page.filament %}<div><dt>Filament</dt><dd><span class="swatch"></span>{{ page.filament }}</dd></div>{% endif %}
+      </dl>
+    </div>
+  </header>
+  {% if page.image %}
+  <figure class="post-hero wrap">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}">
+    {% if page.image_caption %}<figcaption class="mono">{{ page.image_caption }}</figcaption>{% endif %}
+  </figure>
+  {% else %}
+  <div class="post-hero wrap"><div class="plate" aria-hidden="true"><span>{{ num }}</span></div></div>
+  {% endif %}
+  <div class="wrap narrow prose">
+    {{ content }}
+  </div>
+  <nav class="wrap narrow pager mono" aria-label="More layers">
+    {% assign entries = site.posts | sort: "chapter" %}
+    {% for p in entries %}
+      {% if p.chapter == page.chapter %}
+        {% assign i = forloop.index0 %}
+      {% endif %}
+    {% endfor %}
+    {% assign prev_i = i | minus: 1 %}
+    {% assign next_i = i | plus: 1 %}
+    <span>{% if i > 0 %}{% assign pp = entries[prev_i] %}<a href="{{ pp.url | relative_url }}">← Layer {{ pp.chapter | prepend: '0' | slice: -2, 2 }}<br><strong>{{ pp.title }}</strong></a>{% endif %}</span>
+    <span class="next">{% if next_i < entries.size %}{% assign np = entries[next_i] %}<a href="{{ np.url | relative_url }}">Layer {{ np.chapter | prepend: '0' | slice: -2, 2 }} →<br><strong>{{ np.title }}</strong></a>{% endif %}</span>
+  </nav>
+</article>

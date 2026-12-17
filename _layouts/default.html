@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{% if page.title and page.layout != "home" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:site_name" content="{{ site.title }}">
+{% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
+<link rel="preload" href="{{ '/assets/fonts/space-grotesk-latin-700-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+</head>
+<body class="{{ page.layout }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      {% include stack.svg %}
+      <span class="brand-text">
+        <span class="brand-kicker">Studio Graham</span>
+        <span class="brand-name">Print Lab</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.layout == "home" %} aria-current="page"{% endif %}>Log</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>The fleet</a>
+      <a href="https://www.studiograham.net/" class="nav-out">Photography ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="mono">Printed in a garage in Australia by Trevor, Bob &amp; Manny.</p>
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }} · <a href="https://www.studiograham.net/">studiograham.net</a></p>
+  </div>
+</footer>
+</body>
+</html>

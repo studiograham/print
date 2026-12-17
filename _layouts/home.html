@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="eyebrow mono">Build log · started 9 June 2026</p>
+    <h1 class="hero-title">One wobbly printer became <span class="hl">three</span>.<br>This is how it happened.</h1>
+    <div class="hero-copy">{{ content }}</div>
+    <dl class="readout mono">
+      <div><dt>Printers</dt><dd>3</dd></div>
+      <div><dt>Filament rolls</dt><dd>100+</dd></div>
+      <div><dt>Log entries</dt><dd>{{ site.posts.size }}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap log" aria-labelledby="log-heading">
+  <h2 id="log-heading" class="section-label mono">The log, newest layer first</h2>
+  <ol class="cards">
+    {% assign entries = site.posts | sort: "chapter" | reverse %}
+    {% for post in entries %}
+    <li class="card" style="--accent: {{ post.colour | default: '#ff6b3d' }}">
+      <a href="{{ post.url | relative_url }}" class="card-link">
+        {% if post.image %}<img class="card-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<div class="card-img card-pattern" aria-hidden="true"><span>{{ post.chapter | prepend: '0' | slice: -2, 2 }}</span></div>{% endif %}
+        <div class="card-body">
+          <p class="card-meta mono">Layer {{ post.chapter | prepend: '0' | slice: -2, 2 }} · {{ post.when }}</p>
+          <h3 class="card-title">{{ post.title }}</h3>
+          <p class="card-excerpt">{{ post.summary }}</p>
+          {% if post.printers %}<p class="chips">{% for p in post.printers %}<span class="chip">{{ p }}</span>{% endfor %}</p>{% endif %}
+        </div>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
