@@ -10,8 +10,8 @@ I'm Luke. I take photos over at [studiograham.net](https://www.studiograham.net/
 <div class="fleet">
   <div class="bot" style="--bot: var(--c1)">
     <h3>Trevor</h3>
-    <p class="model">Bambu Lab A1 Mini · since 9 June 2026</p>
-    <p>The original, and still the test pilot. Every new or unknown filament goes through Trevor before it gets near an AMS. Also handles TPU and small background jobs.</p>
+    <p class="model">Bambu Lab A1 Mini + AMS Lite · since 9 June 2026</p>
+    <p>The original. Started out as the test pilot, then got his own AMS Lite on 24 July 2026 and became a full member of the club, multi-colour and all.</p>
   </div>
   <div class="bot" style="--bot: var(--c2)">
     <h3>Bob</h3>

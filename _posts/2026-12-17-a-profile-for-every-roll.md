@@ -16,7 +16,7 @@ Every brand and material prints a little differently, so every roll gets its own
 
 1. **Start from the data sheet.** The manufacturer's technical data sheet (TDS) has the recommended temperatures and speeds.
 2. **Use "Save As".** In Bambu Studio you can't edit the built-in profiles directly. Pick the closest existing profile, change what you need, and save it as a new one.
-3. **Test it on Trevor.** A small print on the A1 Mini before the roll goes into an AMS.
+3. **Test it.** Run a small print with the new profile before trusting it with a long job.
 
 Bambu's own rolls are the easy ones. They tell the AMS what they are when you load them, so they don't need a profile from me.
 
@@ -52,5 +52,5 @@ A hundred rolls is too many to remember. They live on a wheeled four-tier rack t
 
 <div class="callout">
 <span class="callout-label">Lesson 03</span>
-<p>The data sheet is your starting point, and Trevor is your test bench. A new profile isn't finished until it's printed something.</p>
+<p>The data sheet is your starting point. A new profile isn't finished until it's printed something.</p>
 </div>

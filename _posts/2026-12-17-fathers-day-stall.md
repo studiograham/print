@@ -30,7 +30,6 @@ With a batch this size, routing made the difference:
 
 - **Bob** took the Goofy Eyes prints. They're the bigger, multi-colour character pieces, and that's what Bob is for.
 - **Manny** took the clickers and the keychain. Small parts, lots of them, and colour changes.
-- **Trevor** stayed on filler jobs and testing, so the AMS printers could keep running.
 
 For Bob's queue I put a thin layer of glue stick on the plate before small parts and silk PLA. Small parts have less surface area to hold on with, and one coming loose partway through can ruin the rest of the plate.
 

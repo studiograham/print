@@ -2,11 +2,11 @@
 title: Meet Bob and Manny
 chapter: 2
 date: 2026-12-17 20:02:00 +1100
-when: Late June 2026
+when: Late June – July 2026
 printers: [Bob, Manny, Trevor]
 filament: Multi-colour, via AMS Lite
 colour: "#2bb5a3"
-summary: Two full-size A1s with AMS Lite join the garage, and every printer ends up with a job.
+summary: Two full-size A1s with AMS Lite join the garage, and a month later Trevor gets an AMS Lite of his own.
 ---
 By the end of June, Trevor had company. Two Bambu Lab A1s arrived, each with an **AMS Lite**, and they were named **Bob** and **Manny**.
 
@@ -19,7 +19,7 @@ Having two of them also means long jobs can be split across both and finish in h
 
 ## Everyone gets a job
 
-With three printers, I needed some rules about which one prints what. This is where it settled:
+With three printers, I needed some rules about which one prints what. At the start, this is how it worked:
 
 | Printer | Job |
 |---|---|
@@ -33,7 +33,11 @@ The most important rule is the first one. **Every new filament goes through Trev
 
 A lot of my filament is Jayo. The catch is that Jayo spools have a bigger centre hole than the AMS Lite expects, so they don't sit properly in it. The fix was to print **hub adapters** that fill the gap. Printing parts to improve the printer is one of the best things about this hobby.
 
+## Trevor joins the club
+
+On **24 July 2026** I bought an AMS Lite for Trevor as well. From then on Trevor wasn't just the test bed any more. He's a full member of the 3D printer club, printing in multiple colours like the other two.
+
 <div class="callout">
 <span class="callout-label">Lesson 02</span>
-<p>Give each printer a job. Testing everything on one machine first has saved more failed prints than any setting I've changed.</p>
+<p>Give each printer a job, and be ready to change the jobs as the setup grows.</p>
 </div>

@@ -12,7 +12,7 @@ Six months after Trevor arrived, this is where things are.
 
 ## The setup
 
-- **Three printers:** Trevor (A1 Mini), Bob and Manny (A1 with AMS Lite)
+- **Three printers, each with an AMS Lite:** Trevor (A1 Mini), Bob and Manny (A1)
 - **A reinforced bench** with steel brackets, a cross plank, weight on the bottom and anti-vibration feet
 - **More than a hundred rolls of filament** on a wheeled rack, all logged in Bambu Handy
 - **A camera** on the bench so I can check a print without going out to the garage
