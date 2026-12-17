@@ -26,7 +26,7 @@ The current project is a series of **shop and kitchen toys** for my daughter, so
 
 There was going to be a massive **SpaceX build**: a mechanical hand, tower sections, a launch cradle and tower, a Super Heavy booster and a Starship V3. It's on hold indefinitely. The rockets and the launch pad turned out to be too big and awkward to be practical.
 
-Also on the list: more Star Wars models, and a set of **12-panel balls** in two colour pairs, cyan with red and neon green with purple.
+Already done and off the list: more Star Wars models, and a set of **12-panel balls** in two colour pairs, cyan with red and neon green with purple.
 
 ## What's next
 
