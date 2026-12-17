@@ -3,6 +3,7 @@ title: "“Can you print me one?” Requests from work"
 chapter: 7
 date: 2026-12-18 01:30:00 +1100
 when: December 2026
+printers: [Bob]
 filament: Black
 colour: "#3a3f4b"
 card_image: /assets/photos/shield-recharger-plate.jpg
@@ -14,9 +15,9 @@ If people know you've got a 3D printer, sooner or later someone asks if you can 
 
 The latest request was a **Shield Recharger** from the game *Arc Raiders*, a prop version of the in-game item.
 
-It took **7.4 hours** to print in black. Every part came off a single plate: the ridged grip sections, the cone-shaped end caps, the rings, the long flat piece and a handful of small fittings.
+Bob printed it in black, and it took **7.4 hours**. Every part came off a single plate: the ridged grip sections, the cone-shaped end caps, the rings, the long flat piece and a handful of small fittings.
 
-<figure class="photo"><img src="/assets/photos/shield-recharger-plate.jpg" alt="A build plate covered in black printed parts: ridged cylinders, cone-shaped pieces, rings and a long flat piece"><figcaption>All the parts on one plate, straight off the printer.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/shield-recharger-plate.jpg" alt="A build plate covered in black printed parts: ridged cylinders, cone-shaped pieces, rings and a long flat piece"><figcaption>All the parts on one plate, straight off Bob.</figcaption></figure>
 
 Some of the pieces have overhangs that can't print on thin air, so they needed supports underneath while they printed.
 
@@ -28,5 +29,5 @@ A request from someone else is different from printing for yourself. You're work
 
 <div class="callout">
 <span class="callout-label">Lesson 07</span>
-<p>Check the time estimate in the slicer before you say yes. A 7.4-hour print takes one printer out of action for a whole day.</p>
+<p>Check the time estimate in the slicer before you say yes. A 7.4-hour print takes a printer out of action for most of a day.</p>
 </div>
