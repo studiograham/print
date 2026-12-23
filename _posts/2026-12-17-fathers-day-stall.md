@@ -13,11 +13,19 @@ summary: Six designs, two printers, one deadline and a Notion board to keep trac
 ---
 Father's Day in Australia is the first Sunday in September, and the school runs a stall where kids can buy a present for their dad (or grandad, or uncle). This year some of the stock came out of our garage.
 
-A deadline and a batch of stock meant planning it properly.
+## It started with Optimus
+
+This little guy was the inspiration for it. In early August I gave a **Goofy Eyes Optimus Prime** to a colleague at work. He enjoyed him so much that he kept him there for everyone to see.
+
+<figure class="photo" style="max-width: 460px"><img src="/assets/photos/optimus-prime-at-work.jpg" alt="A blue and red Goofy Eyes Optimus Prime with bulging white eyes, sitting on a white shelf and looking down to one side"><figcaption>Optimus in the wild, unguarded.</figcaption></figure>
+
+Many people enjoyed seeing him in the repair room. The operations team did not. Optimus isn't "visual standards", apparently.
+
+It became a game of cat and mouse. We tried to keep him away from the ops team, and they constantly stalked the place, hoping to catch him out in the open.
 
 ## The shortlist
 
-In priority order:
+A deadline and a batch of stock meant planning it properly. Here's the shortlist, in priority order:
 
 1. **Goofy Eyes Optimus Prime**
 2. **Goofy Eyes Darth Vader**
