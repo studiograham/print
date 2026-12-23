@@ -44,6 +44,10 @@ With three printers, I needed some rules about which one prints what. At the sta
 
 The most important rule is the first one. **Every new filament goes through Trevor first.** If a roll is badly wound or prints strangely, I want to find out on the printer that's easy to watch and easy to clear, not halfway through a long AMS job on Bob.
 
+Bob's job suits him. Here he is a bit later, once he had his green trim, printing a Goofy Eyes Pikachu. It's still sitting on Murphy's shelf today.
+
+<figure class="photo" style="max-width: 520px"><img src="/assets/photos/bob-printing-pikachu.jpg" alt="Bob, with green trim, printing a yellow Goofy Eyes Pikachu that has a body, arms and tail but no head yet, beside a green bin full of filament scraps"><figcaption>Pikachu at layer 356 of 591. Head to follow.</figcaption></figure>
+
 ## The Jayo spool problem
 
 A lot of my filament is Jayo. The catch is that Jayo spools have a bigger centre hole than the AMS Lite expects, so they don't sit properly in it. The fix was to print **hub adapters** that fill the gap. Printing parts to improve the printer is one of the best things about this hobby.
