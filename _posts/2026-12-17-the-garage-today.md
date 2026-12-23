@@ -12,9 +12,11 @@ Six months after Trevor arrived, this is where things are.
 
 ## The setup
 
-<figure class="photo"><img src="/assets/photos/bench-three-printers-december.jpg" alt="The garage bench with Bob in green trim on the left, Manny in orange trim in the middle and Trevor in purple trim on the right, surrounded by tools, spools and scraps of filament"><figcaption>All three on 23 December 2026: Bob in green, Manny in orange, Trevor in purple. Now with added detritus. I need to clean up.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/bench-heavy-shelves-december.jpg" alt="The garage bench with Bob in green trim on the left, Manny in orange trim in the middle and Trevor in purple trim on the right, surrounded by tools, spools and scraps of filament, with boxes, dumbbells and a storage tub on the shelves underneath"><figcaption>All three on 23 December 2026: Bob in green, Manny in orange, Trevor in purple. Now with added detritus. I need to clean up.</figcaption></figure>
 
 For comparison, here's [the bench in July](/meet-bob-and-manny/#trevor-joins-the-club), before the colours and most of the mess.
+
+Not all of it is mess, though. The heavy things under the shelves are there to keep the printers stable, which I learned the hard way [back at the start](/sir-prints-a-lot/#fixing-the-bench).
 
 - **Three printers, each with an AMS Lite:** Trevor (A1 Mini), Bob and Manny (A1)
 - **A reinforced bench** with steel brackets, a cross plank, weight on the bottom and anti-vibration feet
