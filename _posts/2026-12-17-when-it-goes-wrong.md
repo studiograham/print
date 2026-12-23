@@ -1,9 +1,9 @@
 ---
 title: "When it goes wrong: jams, cables and a bent hotend"
-chapter: 10
+chapter: 11
 date: 2026-12-17 20:05:00 +1100
 when: Late November – early December 2026
-printers: [Trevor, Bob]
+printers: [Trevor, Bob, Manny]
 filament: Whatever was loaded at the time
 colour: "#e5484d"
 card_image: /assets/photos/trevor-hotend-front.jpg
@@ -15,9 +15,9 @@ Six months, three printers and a lot of hours. Things have broken. None of it ha
 
 The AMS Lite feeds each roll through a PTFE tube to a hub, and from there to the print head. More than once, filament got stuck in the tubes at the hub. Each time, the jam had to be cleared before that roll would feed again.
 
-## A damaged sensor cable
+## Torn sensor cables
 
-At one point a sensor cable for the filament cutter was damaged. Bambu Lab support sent replacement cables free of charge, which counts for a lot when you've got three of their printers.
+I tore the filament sensor cable on Trevor, then Manny, then Bob. [That story has its own post](/three-torn-cables/). Bambu Lab support sent replacement cables free of charge, which counts for a lot when you've got three of their printers.
 
 ## Bob's "tangled" error
 
@@ -25,7 +25,19 @@ Bob started throwing a "tangled" error. After a filament cut, the reload would c
 
 The useful discovery was that **the fault follows the port, not the tube.** Swap the tubes around and the problem stays at the same port. That points at the hub, not the filament.
 
-The likely cause is how it's mounted. Bob's AMS sits overhead, and when the print head parks the tubes pull the hub sideways. The fix I'm working on is a bracket to hold the hub straight, plus longer PTFE tubes than the stock ones (about 700 mm), so there's slack instead of tension.
+The likely cause is how it's mounted. Bob's AMS sits overhead, and when the print head parks the tubes pull the hub sideways. The fix is a brace that keeps the hub upright so it can't tilt. All three printers have one now.
+
+<div class="gallery">
+  <figure><img src="/assets/photos/hub-brace-bob.jpg" alt="A green brace on top of Bob's print head, clipped around the AMS hub where the filament tubes go in"><figcaption>Bob's brace, in green.</figcaption></figure>
+  <figure><img src="/assets/photos/hub-brace-manny.jpg" alt="An orange brace on top of Manny's print head, holding the AMS hub upright"><figcaption>Manny's, in orange.</figcaption></figure>
+  <figure><img src="/assets/photos/hub-brace-trevor.jpg" alt="A purple brace on top of Trevor's print head, holding the AMS hub upright, with a spare white tube hanging beside it"><figcaption>Trevor's, in purple, with a spare tube beside it.</figcaption></figure>
+</div>
+
+That's ended the tangle errors, for the most part. Some filament is just badly wound, and no brace will fix that. The other part of the plan is longer PTFE tubes than the stock ones (about 700 mm), so there's slack instead of tension. So far only Manny has them.
+
+The extra PTFE tube on Trevor isn't a mistake. It's for an external spool, which I use now and then for specific jobs.
+
+<figure class="photo" style="max-width: 520px"><img src="/assets/photos/trevor-external-spool.jpg" alt="Trevor's empty white external spool holder, mounted behind the printer next to a purple cable chain"><figcaption>Trevor's external spool holder, waiting for its next job.</figcaption></figure>
 
 ## A firmware update that broke things
 
@@ -40,6 +52,8 @@ This is the big one. One day in December, a 40-minute print on Trevor lost first
   <figure><img src="/assets/photos/trevor-hotend-side.jpg" alt="Side view of the bent heater assembly with strands of PLA hanging off it"><figcaption>From the side, with strands of PLA hanging off it.</figcaption></figure>
   <figure><img src="/assets/photos/trevor-hotend-blobs.jpg" alt="A hand holding two blobs of white and blue PLA under the damaged hotend, with the word Joy written on the photo"><figcaption>What came off it. Joy.</figcaption></figure>
 </div>
+
+On the same day, I tore Bob's filament sensor cable while fitting a brace to his AMS hub. Trevor wasn't going anywhere, so [he gave Bob his](/three-torn-cables/#trevor-the-donor).
 
 Bambu's position is that the hotend is a consumable part, so it isn't covered by warranty. That's fair enough, but it means buying a new one.
 
@@ -57,6 +71,6 @@ Trevor's accident came from one bad first layer. When a first layer won't stick,
 Glue is the last step, not the first. ([Manny got there in July](/manny-wont-stick/).) If you start with glue, you hide the real problem.
 
 <div class="callout">
-<span class="callout-label">Lesson 10</span>
+<span class="callout-label">Lesson 11</span>
 <p>The first layer decides everything. If it doesn't look right, stop the print before it becomes a bigger problem.</p>
 </div>

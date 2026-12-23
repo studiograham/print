@@ -1,6 +1,6 @@
 ---
 title: The garage print farm, six months in
-chapter: 11
+chapter: 12
 date: 2026-12-17 20:06:00 +1100
 when: December 2026
 printers: [Trevor, Bob, Manny]
@@ -36,8 +36,8 @@ Already done and off the list: more Star Wars models, and a set of **12-panel ba
 
 ## What's next
 
-- **A new hotend for Trevor** (see Layer 10)
-- **A bracket and longer PTFE tubes** for Bob's AMS hub
+- **A new hotend for Trevor** (see Layer 11)
+- **Longer PTFE tubes** for Bob and Trevor. Manny already has his
 - **TPU.** The AMS Lite can't feed it, so it'll go into the print head directly on all three printers
 - **The last few filament profiles:** Elegoo standard PLA, Elegoo Marble and a roll of Slic3D Cocoa Brown
 - **Filament drying.** Silica gel has been enough so far. If it stops being enough, a cheap food dehydrator is the budget option I'd try first
