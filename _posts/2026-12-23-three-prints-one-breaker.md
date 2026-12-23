@@ -7,8 +7,8 @@ printers: [Trevor, Bob, Manny]
 filament: Silk PLA
 colour: "#a23bd6"
 image: /assets/photos/outage-red-skull-error.jpg
-image_alt: A green-trimmed A1 showing a Printer Error message, with a half-finished red and black skull on the plate
-image_caption: Not what you want to see first thing in the morning.
+image_alt: Bob, with green trim, showing a Printer Error message, with a half-finished red and black skull on the plate
+image_caption: Bob. Not what you want to see first thing in the morning.
 card_image: /assets/photos/outage-trevor-finished-skull.jpg
 summary: Trevor, Bob and Manny were all deep into long overnight prints when the power went out. Only one of them finished.
 ---
@@ -24,13 +24,13 @@ Bambu printers can pick up a print after losing power, so I resumed all three an
 
 Bob and Manny both came back slightly out of line. Everything after the restart was printed off to one side of everything before it, and there's no saving a skull with a step in it. Both went in the bin.
 
-<figure class="photo"><img src="/assets/photos/outage-purple-skull.jpg" alt="An orange-trimmed A1 printing a purple skull, with a ragged, shifted top edge and 72% on the screen"><figcaption>72% done, with 3 hours 23 minutes of making it worse to go.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/outage-purple-skull.jpg" alt="Manny, with orange trim, printing a purple skull, with a ragged, shifted top edge and 72% on the screen"><figcaption>Manny, 72% done, with 3 hours 23 minutes of making it worse to go.</figcaption></figure>
 
 <figure class="photo"><img src="/assets/photos/outage-purple-skull-shift.jpg" alt="Close-up of the purple skull, where the newest layers stick out past the edge of the layers below"><figcaption>Up close. The new layers hang over the edge of the old ones.</figcaption></figure>
 
-<figure class="photo"><img src="/assets/photos/outage-failed-purple.jpg" alt="The failed purple skull off the printer, cut off flat partway up with its supports still attached"><figcaption>Failed skull number one. It was meant to have a top.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/outage-failed-purple.jpg" alt="The failed purple skull off the printer, cut off flat partway up with its supports still attached"><figcaption>Manny's skull. It was meant to have a top.</figcaption></figure>
 
-<figure class="photo"><img src="/assets/photos/outage-failed-red.jpg" alt="The failed red and black skull off the printer, with the grid of infill showing where it stopped"><figcaption>Failed skull number two, with its insides on show.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/outage-failed-red.jpg" alt="The failed red and black skull off the printer, with the grid of infill showing where it stopped"><figcaption>Bob's skull, with its insides on show.</figcaption></figure>
 
 ## Why they shifted
 
@@ -40,9 +40,9 @@ I don't know which of those got Bob and Manny. I restarted both skulls from the 
 
 ## Insult to injury
 
-Then, partway through its second attempt, one of the skulls ran out of filament and carried on in a different colour. Oops.
+Then, partway through the second attempt, Manny ran out of filament and carried on in a different colour. Oops.
 
-<figure class="photo"><img src="/assets/photos/outage-skull-colour-change.jpg" alt="A purple skull on the orange-trimmed A1, with the newest layers at the top printed in blue"><figcaption>Purple, until it wasn't.</figcaption></figure>
+<figure class="photo"><img src="/assets/photos/outage-skull-colour-change.jpg" alt="Manny's second purple skull, with the newest layers at the top printed in blue"><figcaption>Purple, until it wasn't.</figcaption></figure>
 
 ## What tripped it?
 
