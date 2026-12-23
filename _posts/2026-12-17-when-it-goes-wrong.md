@@ -2,7 +2,7 @@
 title: "When it goes wrong: jams, cables and a bent hotend"
 chapter: 8
 date: 2026-12-17 20:05:00 +1100
-when: July – December 2026
+when: Late November – early December 2026
 printers: [Trevor, Bob]
 filament: Whatever was loaded at the time
 colour: "#e5484d"
@@ -33,7 +33,7 @@ After one firmware update, Bob and Trevor started failing to connect and downloa
 
 ## Trevor's bad day
 
-This is the big one. On 12 December, a 40-minute print on Trevor lost first-layer adhesion. The loose print wrapped itself around the hotend heater assembly and bent it backwards.
+This is the big one. One day in December, a 40-minute print on Trevor lost first-layer adhesion. The loose print wrapped itself around the hotend heater assembly and bent it backwards.
 
 <div class="gallery">
   <figure><img src="/assets/photos/trevor-hotend-front.jpg" alt="Trevor's hotend from the front, the heater assembly bent back and coated in white PLA"><figcaption>From the front. The heater assembly is bent back and coated in PLA.</figcaption></figure>
