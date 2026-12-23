@@ -1,6 +1,6 @@
 ---
 title: Three prints, one circuit breaker
-chapter: 14
+chapter: 15
 date: 2026-12-23 15:30:00 +1100
 when: December 2026
 printers: [Trevor, Bob, Manny]
@@ -61,6 +61,6 @@ He resumed, lined himself up and finished his Ankylosaurus, the same skull he'd 
 <figure class="photo"><img src="/assets/photos/outage-trevor-finished-skull.jpg" alt="The finished Ankylosaurus skull in blue, purple and pink on a black display stand"><figcaption>The finished Ankylosaurus. One out of three. Well done, Trevor.</figcaption></figure>
 
 <div class="callout">
-<span class="callout-label">Lesson 14</span>
+<span class="callout-label">Lesson 15</span>
 <p>After a power cut, resume the print but stay and watch the next few layers. If they don't line up with the ones below, stop there and save the filament.</p>
 </div>

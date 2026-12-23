@@ -1,6 +1,6 @@
 ---
 title: My favourite prints
-chapter: 16
+chapter: 17
 date: 2026-12-23 17:00:00 +1100
 when: December 2026
 words_by: Luke
@@ -41,6 +41,6 @@ I really love the Mark IV tank from World War One, because it's a reminder of te
 If it wasn't for the atrocities of World War One, the tank as it is today probably wouldn't exist, or it may even be a different story entirely. It's a connection to a past that is over a century ago, yet very modern in terms of human interaction and scale.
 
 <div class="callout">
-<span class="callout-label">Lesson 16</span>
+<span class="callout-label">Lesson 17</span>
 <p>Patience. Don't rush things, and prepare for failure.</p>
 </div>
