@@ -6,11 +6,14 @@ when: June 2026
 printers: [Trevor]
 filament: Blue/Red Silk PLA
 colour: "#ff6b3d"
+card_image: /assets/photos/sir-prints-a-lot-day-one.jpg
 summary: A Bambu Lab A1 Mini for my daughter, a wobbly bench, a lot of failed prints, and a new name.
 ---
 On 9 June 2026 a Bambu Lab A1 Mini came home. Officially it was for my daughter, who was eight. I knew nothing about 3D printing, and I wasn't interested in the 3D modelling side. I wanted to learn the printer well enough to teach her how to use it.
 
 Its first name was Sir Prints-a-Lot. That didn't last. My daughter decided it needed a proper name, and it's been **Trevor** ever since.
+
+<figure class="photo" style="max-width: 520px"><img src="/assets/photos/sir-prints-a-lot-day-one.jpg" alt="A brand new white A1 Mini running its calibration on an empty wooden bench, with a roll of blue and red silk PLA on the side"><figcaption>Sir Prints-a-Lot during set-up, back when the bench was clear of detritus. And before I knew about printer poop.</figcaption></figure>
 
 ## Three rolls to start
 
