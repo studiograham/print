@@ -25,9 +25,15 @@ The whole filament collection was three rolls:
 
 At the time I didn't really know the difference between them. I do now (see Layer 03).
 
+## The first print
+
+The very first thing he printed was a fidget hexagon, on the same day he came home.
+
+<figure class="photo"><video controls muted loop playsinline preload="metadata" width="1260" height="810" poster="/assets/photos/first-print-fidget-hexagon.jpg" aria-label="Timelapse of a blue and red silk fidget hexagon being printed, layer by layer" style="display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: var(--radius)"><source src="/assets/video/first-print-fidget-hexagon.mp4" type="video/mp4"></video><figcaption>Print number one, in two and a half seconds.</figcaption></figure>
+
 ## A very ambitious second print
 
-Most people would print something small and simple while they worked out what they were doing. Trevor's second print, ever, was a triceratops skull.
+Most people would print a few more small, simple things while they worked out what they were doing. Trevor's second print, ever, was a triceratops skull.
 
 <figure class="photo"><img src="/assets/photos/first-triceratops.jpg" alt="A pink and blue silk triceratops skull part way through printing on the A1 Mini, held up by tree supports, with bits of filament scattered over the bench"><figcaption>Print number two. Horns, frill and no beak.</figcaption></figure>
 
