@@ -1,6 +1,6 @@
 ---
 title: Murphy's favourite prints
-chapter: 14
+chapter: 15
 date: 2026-12-23 16:50:00 +1100
 when: December 2026
 words_by: Murphy
@@ -29,6 +29,6 @@ I like the llama because sometimes, after PE in school, it kind of looks like me
 I like it because sometimes it reminds me of cats just being silly. I like to move its head around and make it look really goofy, like it's giving you the side eye.
 
 <div class="callout">
-<span class="callout-label">Lesson 14</span>
+<span class="callout-label">Lesson 15</span>
 <p>Sometimes it messes up, and also it takes a very long time to print big stuff.</p>
 </div>
