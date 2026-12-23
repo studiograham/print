@@ -6,8 +6,8 @@ when: December 2026
 printers: [Trevor]
 filament: Jayo/Sovol Silk PLA
 colour: "#ff6b3d"
-image: /assets/photos/trevor-air-printed-skull.jpg
-image_alt: An unfinished blue and purple Ankylosaurus skull, with ragged broken layers along the top where the filament stopped
+image: /assets/photos/trevor-unfinished-ankylosaurus.jpg
+image_alt: An unfinished blue and purple Ankylosaurus skull, with its snout missing and ragged layers where the filament stopped
 image_caption: Trevor's Ankylosaurus skull. So very close to the end when the filament stopped.
 summary: A new hotend, a new sensor, and a printer that kept going with nothing coming out. Then, finally, a Benchy.
 ---
