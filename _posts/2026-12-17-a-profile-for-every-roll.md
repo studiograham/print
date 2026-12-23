@@ -6,6 +6,7 @@ when: Then – now
 printers: [Trevor, Bob, Manny]
 filament: Jayo, Elegoo, eSUN, CC3D, Bambu and more
 colour: "#f5c542"
+card_image: /assets/photos/custom-filaments-card.png
 summary: How three rolls became more than a hundred, and why each one gets its own settings.
 ---
 Three rolls of filament in June. More than a hundred by December. Jayo, Elegoo, eSUN, CC3D, Bambu and a few others, in silk, matte, marble, wood, glow-in-the-dark, glitter and clear.
