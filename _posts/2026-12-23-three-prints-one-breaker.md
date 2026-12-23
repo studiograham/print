@@ -1,0 +1,56 @@
+---
+title: Three prints, one circuit breaker
+chapter: 11
+date: 2026-12-23 15:30:00 +1100
+when: December 2026
+printers: [Trevor, Bob, Manny]
+filament: Silk PLA
+colour: "#a23bd6"
+image: /assets/photos/outage-red-skull-error.jpg
+image_alt: A green-trimmed A1 showing a Printer Error message, with a half-finished red and black skull on the plate
+image_caption: Not what you want to see first thing in the morning.
+card_image: /assets/photos/outage-trevor-finished-skull.jpg
+summary: Trevor, Bob and Manny were all deep into long overnight prints when the power went out. Only one of them finished.
+---
+I left all three printers running overnight, each on a dinosaur skull, and each one a print of more than eight hours.
+
+At about 2am the circuit breaker tripped. The prints were somewhere between 57% and 75% done.
+
+Gutted.
+
+## Pressing resume
+
+Bambu printers can pick up a print after losing power, so I resumed all three and hoped.
+
+Bob and Manny both came back slightly out of line. Everything after the restart was printed off to one side of everything before it, and there's no saving a skull with a step in it. Both went in the bin.
+
+<figure class="photo"><img src="/assets/photos/outage-purple-skull.jpg" alt="An orange-trimmed A1 printing a purple skull, with a ragged, shifted top edge and 72% on the screen"><figcaption>72% done, with 3 hours 23 minutes of making it worse to go.</figcaption></figure>
+
+<figure class="photo"><img src="/assets/photos/outage-purple-skull-shift.jpg" alt="Close-up of the purple skull, where the newest layers stick out past the edge of the layers below"><figcaption>Up close. The new layers hang over the edge of the old ones.</figcaption></figure>
+
+## Why they shifted
+
+When the power goes, the motors let go and the bed goes cold. On restart the printer has to find its position again, and it only has to be slightly wrong for the rest of the print to be wrong too. A print can also come loose from the plate as it cools.
+
+I don't know which of those got Bob and Manny. I restarted both skulls from the beginning and they've been fine since, so it doesn't look like anything is wrong with the printers.
+
+## What tripped it?
+
+I don't know that yet either. It probably wasn't the printers, though. One of them runs through a smart plug that logs its power use, and the log was steady at about 95 watts right up until it stopped, some time between 1:57 and 2:07am. All three together would only have been using about 250 watts, which is less than a lot of kitchen appliances.
+
+So something else on the circuit is the suspect, and I'm still looking.
+
+## Trevor, of all printers
+
+<figure class="photo"><img src="/assets/photos/outage-trevor-paused.jpg" alt="Trevor, with purple trim, paused partway through a pink and purple skull surrounded by supports"><figcaption>Trevor, paused partway up his Ankylosaurus skull.</figcaption></figure>
+
+Trevor has had a [bent hotend](/when-it-goes-wrong/), and then he spent a night [printing thin air](/trevor-prints-thin-air/). If you'd asked me which printer would survive a blackout, I wouldn't have picked him.
+
+He resumed, lined himself up and finished his Ankylosaurus. There's an obvious layer line in the first third of the print where he stopped and started, but it's not terrible. The jaw was the last piece to print.
+
+<figure class="photo"><img src="/assets/photos/outage-trevor-finished-skull.jpg" alt="The finished Ankylosaurus skull in blue, purple and pink on a black display stand"><figcaption>The finished Ankylosaurus. One out of three. Well done, Trevor.</figcaption></figure>
+
+<div class="callout">
+<span class="callout-label">Lesson 11</span>
+<p>After a power cut, resume the print but stay and watch the next few layers. If they don't line up with the ones below, stop there and save the filament.</p>
+</div>
