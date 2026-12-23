@@ -10,6 +10,7 @@ layout: default
       <p class="post-dek">{{ page.summary }}</p>
       <dl class="slicer mono">
         <div><dt>When</dt><dd>{{ page.when }}</dd></div>
+        {% if page.words_by %}<div><dt>Words by</dt><dd>{{ page.words_by }}</dd></div>{% endif %}
         {% if page.printers %}<div><dt>Printers</dt><dd>{{ page.printers | join: ", " }}</dd></div>{% endif %}
         {% if page.filament %}<div><dt>Filament</dt><dd><span class="swatch"></span>{{ page.filament }}</dd></div>{% endif %}
       </dl>
