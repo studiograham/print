@@ -3,7 +3,7 @@ title: Manny won't stick
 chapter: 3
 date: 2026-07-11 20:00:00 +1000
 when: 11 July 2026
-printers: [Manny]
+printers: [Manny, Bob]
 filament: Red
 colour: "#d7332b"
 card_image: /assets/photos/lego-rocket-launch-tower.jpg
@@ -30,6 +30,15 @@ It worked. This was the print that finally came good after all that: a launch to
 <div class="gallery" style="grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px">
   <figure><img src="/assets/photos/manny-red-tower.jpg" style="aspect-ratio: auto" alt="A tall red lattice tower, 3D printed in sections, standing on a grey base"><figcaption>The tower, mid-build.</figcaption></figure>
   <figure><img src="/assets/photos/lego-rocket-launch-tower.jpg" style="aspect-ratio: auto" alt="The finished red launch tower, with its crane and arms, standing behind a white Lego Saturn V rocket in a lit display cabinet"><figcaption>Finished, with the Lego Saturn V.</figcaption></figure>
+</div>
+
+## Meanwhile, on Bob
+
+Manny wasn't the only one with rockets on his plate. While he printed the launch tower, Bob was printing a **Starship** and its **Super Heavy booster**.
+
+<div class="gallery" style="grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px">
+  <figure><img src="/assets/photos/super-heavy-booster.jpg" style="aspect-ratio: auto" alt="A tall silver Super Heavy booster with black grid fins, 3D printed, standing on the carpet next to a running shoe"><figcaption>The booster. Shoe for scale.</figcaption></figure>
+  <figure><img src="/assets/photos/starship-full-stack.jpg" style="aspect-ratio: auto" alt="The silver Starship with black fins stacked on top of its booster, taller than the shelves beside it"><figcaption>Starship on top. Taller than the shelves.</figcaption></figure>
 </div>
 
 <div class="callout">
