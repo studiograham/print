@@ -7,7 +7,7 @@ colour: "#7a4fd0"
 image: /assets/photos/benchy-first-and-latest.jpg
 image_alt: Three 3D printed Benchy boats on a black background, a blue and pink one on the left, a white one with eyes in the middle, and a purple and black one on the right
 image_caption: My first Benchy is on the left. The latest is on the right.
-summary: My third print ever was a little boat. I've printed plenty more since.
+summary: My third print ever was a little boat. It should have been my first. I learned and now I've printed plenty more since.
 ---
 A Benchy is the little boat that everyone uses as a test print. I print one before any real print when something has changed:
 
