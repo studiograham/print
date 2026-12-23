@@ -25,6 +25,10 @@ It didn't take Bob long to fail his first print. On 28 June I checked the bench 
 
 It's called **spaghetti**, for obvious reasons. When there's nothing solid under the nozzle, the printer keeps going anyway and squirts filament into the air. It doesn't know anything is wrong. It just makes pasta.
 
+Bob got better. Here he is with Chairman Mao, printed for a friend at work. It wasn't the [last request from work](/requests-from-work/).
+
+<figure class="photo" style="max-width: 520px"><img src="/assets/photos/bob-chairman-mao.jpg" alt="A white figurine of Chairman Mao in a long coat, standing on Bob's build plate with supports under the hem of the coat"><figcaption>Chairman Mao, with supports holding up his coat.</figcaption></figure>
+
 ## Everyone gets a job
 
 With three printers, I needed some rules about which one prints what. At the start, this is how it worked:
