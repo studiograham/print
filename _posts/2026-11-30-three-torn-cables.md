@@ -5,13 +5,12 @@ date: 2026-11-30 20:00:00 +1100
 when: Late November – December 2026
 printers: [Trevor, Manny, Bob]
 colour: "#e0a100"
-image: /assets/photos/sensor-cable-torn.jpg
-image_alt: A thin black ribbon cable coming away from a pale plastic extruder part, with a fingertip behind it
-image_caption: The filament sensor cable, with my finger for scale.
-image_width: 720px
+card_image: /assets/photos/sensor-cable-torn.jpg
 summary: When repairing a problem causes more problems. Then causes them again on the next printer.
 ---
 It started with a stuck extruder gear. While I was trying to fix it, I accidentally tore the filament sensor cable on Trevor.
+
+<figure class="photo" style="max-width: 520px"><img src="/assets/photos/sensor-cable-torn.jpg" alt="A thin black ribbon cable coming away from a pale plastic extruder part, with a fingertip behind it"><figcaption>The filament sensor cable, with my finger for scale.</figcaption></figure>
 
 So now I had two problems.
 

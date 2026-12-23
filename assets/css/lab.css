@@ -122,11 +122,9 @@ img { max-width: 100%; height: auto; display: block; }
 .slicer dd { margin: 2px 0 0; font-size: 14px; display: flex; align-items: center; gap: 8px; }
 .swatch { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 1.5px solid var(--line); flex: none; }
 .post-hero { margin: 8px auto 40px; }
-.post-hero img, .plate { border: 2px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow) var(--accent); }
-.post-hero img { width: 100%; height: auto; margin-inline: auto; object-fit: cover; }
+.plate { border: 2px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow) var(--accent); }
 .plate { height: clamp(140px, 22vw, 240px); }
 .plate span { font-size: clamp(72px, 12vw, 140px); }
-.post-hero figcaption { font-size: 13px; color: var(--muted); margin-top: 12px; }
 
 .prose { padding-bottom: 40px; }
 .prose h2 { font-size: 30px; letter-spacing: -0.02em; line-height: 1.15; margin: 48px 0 12px; }

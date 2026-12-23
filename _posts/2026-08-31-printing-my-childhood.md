@@ -4,10 +4,7 @@ chapter: 8
 date: 2026-08-31 20:00:00 +1000
 when: Late August 2026
 colour: "#f08a9b"
-image: /assets/photos/worms-holy-hand-grenade.jpg
-image_width: 720px
-image_alt: A pink 3D printed Worms character in a green army helmet, mouth wide open, holding up a gold grenade with a cross on top and pointing to the side
-image_caption: The Holy Hand Grenade worm, late August 2026. Calm and measured, as always.
+card_image: /assets/photos/worms-holy-hand-grenade.jpg
 summary: Four heavily armed worms, a Duke Nukem sign, an accidental PETG Batman, and getting the hang of rotation, print faces and multi-colour plates.
 ---
 By late August I'd worked out something dangerous. If I loved it as a kid, someone has probably made a 3D model of it.
@@ -22,7 +19,9 @@ Take **Worms**, the game where small pink worms with silly voices blow each othe
 
 <figure class="photo" style="max-width: 460px"><img src="/assets/photos/worms-shotgun.jpg" alt="A pink 3D printed worm with half-closed eyes and a smirk, pointing a silver and brown shotgun"><figcaption>The shotgun. He's done this before.</figcaption></figure>
 
-The one at the top, with the Holy Hand Grenade, went on to make [my list of favourite prints](/lukes-favourite-prints/).
+<figure class="photo" style="max-width: 560px"><img src="/assets/photos/worms-holy-hand-grenade.jpg" alt="A pink 3D printed Worms character in a green army helmet, mouth wide open, holding up a gold grenade with a cross on top and pointing to the side"><figcaption>The Holy Hand Grenade worm, late August 2026. Calm and measured, as always.</figcaption></figure>
+
+The one with the Holy Hand Grenade went on to make [my list of favourite prints](/lukes-favourite-prints/).
 
 ## Come get some
 

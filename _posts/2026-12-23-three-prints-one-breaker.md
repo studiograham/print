@@ -6,9 +6,6 @@ when: December 2026
 printers: [Trevor, Bob, Manny]
 filament: Silk PLA
 colour: "#a23bd6"
-image: /assets/photos/outage-red-skull-error.jpg
-image_alt: Bob, with green trim, showing a Printer Error message, with a half-finished red and black skull on the plate
-image_caption: Bob. Not what you want to see first thing in the morning.
 card_image: /assets/photos/outage-trevor-finished-skull.jpg
 summary: Trevor, Bob and Manny were all deep into long overnight prints when the power went out. Only one of them finished.
 ---
@@ -17,6 +14,8 @@ I left all three printers running overnight, each on a dinosaur skull, and each 
 At about 2am the circuit breaker tripped. The prints were somewhere between 57% and 75% done.
 
 Gutted.
+
+<figure class="photo"><img src="/assets/photos/outage-red-skull-error.jpg" alt="Bob, with green trim, showing a Printer Error message, with a half-finished red and black skull on the plate"><figcaption>Bob. Not what you want to see first thing in the morning.</figcaption></figure>
 
 ## Pressing resume
 

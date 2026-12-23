@@ -4,9 +4,7 @@ chapter: 10
 date: 2026-09-27 20:00:00 +1000
 when: June – September 2026
 colour: "#7a4fd0"
-image: /assets/photos/benchy-first-and-latest.jpg
-image_alt: Three 3D printed Benchy boats on a black background, a blue and pink one on the left, a white one with eyes in the middle, and a purple and black one on the right
-image_caption: My first Benchy is on the left. The latest is on the right.
+card_image: /assets/photos/benchy-first-and-latest.jpg
 summary: My third print ever was a little boat. It should have been my first. I learned and now I've printed plenty more since.
 ---
 A Benchy is the little boat that everyone uses as a test print. I print one before any real print when something has changed:
@@ -18,6 +16,8 @@ A Benchy is the little boat that everyone uses as a test print. I print one befo
 If the boat comes out right, the real print can go on. I did the same later on, when [Trevor was printing thin air](/trevor-prints-thin-air/).
 
 ## It must be OK
+
+<figure class="photo"><img src="/assets/photos/benchy-first-and-latest.jpg" alt="Three 3D printed Benchy boats on a black background, a blue and pink one on the left, a white one with eyes in the middle, and a purple and black one on the right"><figcaption>My first Benchy is on the left. The latest is on the right.</figcaption></figure>
 
 Funnily enough, the blue and pink Benchy in the photo was my third print ever. It came after [a fidget hexagon and a triceratops skull that lost its beak](/sir-prints-a-lot/).
 

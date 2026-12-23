@@ -16,14 +16,7 @@ layout: default
       </dl>
     </div>
   </header>
-  {% if page.image %}
-  <figure class="post-hero wrap"{% if page.image_width %} style="max-width: {{ page.image_width }}"{% endif %}>
-    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt }}">
-    {% if page.image_caption %}<figcaption class="mono">{{ page.image_caption }}</figcaption>{% endif %}
-  </figure>
-  {% else %}
   <div class="post-hero wrap"><div class="plate" aria-hidden="true"><span>{{ num }}</span></div></div>
-  {% endif %}
   <div class="wrap narrow prose">
     {{ content }}
   </div>

@@ -6,9 +6,7 @@ when: Late June – July 2026
 printers: [Bob, Manny, Trevor]
 filament: Multi-colour, via AMS Lite
 colour: "#2bb5a3"
-image: /assets/photos/bench-bob-manny-trevor.jpg
-image_alt: Two white and grey A1 printers side by side on a cluttered garage bench, each with rolls of filament on an AMS Lite, and part of a third printer with a purple roll at the far right
-image_caption: 21 July 2026. Bob on the left and Manny on the right, before they got their colour accents. Trevor is on the far right.
+card_image: /assets/photos/bench-bob-manny-trevor.jpg
 summary: Two full-size A1s with AMS Lite join the garage, and a month later Trevor gets an AMS Lite of his own.
 ---
 By the end of June, Trevor had company. Two Bambu Lab A1s arrived, each with an **AMS Lite**, and they were named **Bob** and **Manny**.
@@ -33,6 +31,8 @@ Bob got better. Here he is with Chairman Mao, printed for a friend at work. It w
 <figure class="photo" style="max-width: 520px"><img src="/assets/photos/bob-chairman-mao.jpg" alt="A white figurine of Chairman Mao in a long coat, standing on Bob's build plate with supports under the hem of the coat"><figcaption>Chairman Mao, with supports holding up his coat.</figcaption></figure>
 
 ## Everyone gets a job
+
+<figure class="photo"><img src="/assets/photos/bench-bob-manny-trevor.jpg" alt="Two white and grey A1 printers side by side on a cluttered garage bench, each with rolls of filament on an AMS Lite, and part of a third printer with a purple roll at the far right"><figcaption>21 July 2026. Bob on the left and Manny on the right, before they got their colour accents. Trevor is on the far right.</figcaption></figure>
 
 With three printers, I needed some rules about which one prints what. At the start, this is how it worked:
 

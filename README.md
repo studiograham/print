@@ -19,17 +19,16 @@ Don't date a post later than today, or Jekyll will hold it back until that date 
 ## Adding photos
 
 1. Upload photos to `assets/photos/` (**Add file → Upload files**). Around 2000 px on the long edge is plenty.
-2. For the big photo at the top of a post and on its card, add to the post's front matter:
-   ```
-   image: /assets/photos/trevor-hotend.jpg
-   image_alt: Trevor's hotend wrapped in PLA
-   image_caption: Optional caption
-   image_width: 720px   (optional, keeps a tall photo from filling the screen)
-   ```
-3. For a photo inside the text:
-   `![Describe the photo](/assets/photos/bench-brackets.jpg)`
+2. For the photo on the post's home page card, add to the front matter:
+   `card_image: /assets/photos/trevor-hotend.jpg`
+3. For a photo inside the text, with a caption:
+   `<figure class="photo"><img src="/assets/photos/bench-brackets.jpg" alt="Describe the photo"><figcaption>Caption</figcaption></figure>`
 
-Posts without a photo show a coloured "build plate" with the layer number instead.
+   To keep a tall photo from filling the screen, use `<figure class="photo" style="max-width: 520px">`.
+
+Every post starts with a coloured banner showing its layer number, made from `chapter` and `colour`.
+There are no cover photos or videos at the top of posts: put them in the text instead.
+A post without a `card_image` shows the same banner on its home page card.
 
 ## What's where
 

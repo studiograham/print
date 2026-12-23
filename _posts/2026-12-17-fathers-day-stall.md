@@ -6,9 +6,7 @@ when: August – September 2026
 printers: [Bob, Manny]
 filament: Multi-colour PLA and Silk PLA
 colour: "#7a6cf0"
-image: /assets/photos/fathers-day-goofy-eyes.jpg
-image_alt: Three 3D printed Goofy Eyes figures with bulging eyes, Optimus Prime, a silver Mechagodzilla and Darth Vader holding a wobbly red lightsaber
-image_caption: Goofy Eyes Optimus Prime, Mechagodzilla and Darth Vader.
+card_image: /assets/photos/fathers-day-goofy-eyes.jpg
 summary: Six designs, two printers, one deadline and a Notion board to keep track of it all.
 ---
 Father's Day in Australia is the first Sunday in September, and the school runs a stall where kids can buy a present for their dad (or grandad, or uncle). This year some of the stock came out of our garage.
@@ -36,6 +34,8 @@ A deadline and a batch of stock meant planning it properly. Here's the shortlist
 The order mattered. If time or filament ran short, the top of the list got printed and the bottom didn't.
 
 **Goofy Eyes Mechagodzilla** made it to the stall as well, which took it to six designs. All three Goofy Eyes characters were donated.
+
+<figure class="photo"><img src="/assets/photos/fathers-day-goofy-eyes.jpg" alt="Three 3D printed Goofy Eyes figures with bulging eyes, Optimus Prime, a silver Mechagodzilla and Darth Vader holding a wobbly red lightsaber"><figcaption>Goofy Eyes Optimus Prime, Mechagodzilla and Darth Vader.</figcaption></figure>
 
 ## Splitting the work
 

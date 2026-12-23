@@ -5,9 +5,7 @@ date: 2026-08-15 20:00:00 +1000
 when: Mid-August 2026
 filament: PLA Galaxy and other shiny things
 colour: "#2f8fc4"
-image: /assets/photos/fidget-balls.jpg
-image_alt: Four 3D printed fidget balls on a dark cloth, one silver, one gold, one in red, green, purple and light blue panels, and one in light blue and pink with a dark blue cap
-image_caption: Four fidget balls from the testing pile.
+card_image: /assets/photos/fidget-balls.jpg
 summary: A sparkly new filament, a pile of fidget toys, and a dragon egg that refused to hatch.
 ---
 In the middle of August I found some new materials to print in, and they needed testing. Murphy needed things to play with. That worked out well for both of us.
@@ -21,6 +19,8 @@ This is **PLA Galaxy** in Galaxy Peacock Blue. It sparkles, and it shifts betwee
 ## Then Murphy gets hold of it
 
 So I tried different filaments on different fidget models and handed them over.
+
+<figure class="photo"><img src="/assets/photos/fidget-balls.jpg" alt="Four 3D printed fidget balls on a dark cloth, one silver, one gold, one in red, green, purple and light blue panels, and one in light blue and pink with a dark blue cap"><figcaption>Four fidget balls from the testing pile.</figcaption></figure>
 
 A fidget is a tough test. A model on a shelf only has to look good. A fidget has parts that need to move, and it gets handled over and over by someone who isn't going to be gentle for the sake of my feelings.
 

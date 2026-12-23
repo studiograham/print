@@ -6,14 +6,14 @@ when: December 2026
 printers: [Trevor]
 filament: Jayo/Sovol Silk PLA
 colour: "#ff6b3d"
-image: /assets/photos/trevor-unfinished-ankylosaurus.jpg
-image_alt: An unfinished blue and purple Ankylosaurus skull, with its snout missing and ragged layers where the filament stopped
-image_caption: Trevor's Ankylosaurus skull. So very close to the end when the filament stopped.
+card_image: /assets/photos/trevor-unfinished-ankylosaurus.jpg
 summary: A new hotend, a new sensor, and a printer that kept going with nothing coming out. Then, finally, a Benchy.
 ---
 When we last left Trevor, he had a [bent hotend and a coating of PLA](/when-it-goes-wrong/). Since then he's had a new hotend and a new filament sensor. That should have been the end of it.
 
 It wasn't. Trevor started **air printing**. Partway through a silk print the filament would stop coming out, and he'd carry on without it, carefully printing nothing at all. No error and no warning.
+
+<figure class="photo"><img src="/assets/photos/trevor-unfinished-ankylosaurus.jpg" alt="An unfinished blue and purple Ankylosaurus skull, with its snout missing and ragged layers where the filament stopped"><figcaption>Trevor's Ankylosaurus skull. So very close to the end when the filament stopped.</figcaption></figure>
 
 ## Ruling things out
 

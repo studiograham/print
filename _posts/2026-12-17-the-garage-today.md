@@ -15,7 +15,7 @@ Six months after Trevor arrived, this is where things are.
 
 <figure class="photo"><img src="/assets/photos/bench-heavy-shelves-december.jpg" alt="The garage bench with Bob in green trim on the left, Manny in orange trim in the middle and Trevor in purple trim on the right, surrounded by tools, spools and scraps of filament, with boxes, dumbbells and a storage tub on the shelves underneath"><figcaption>All three in December: Bob in green, Manny in orange, Trevor in purple. Now with added detritus. I need to clean up.</figcaption></figure>
 
-For comparison, here's [the bench in July](/meet-bob-and-manny/), before the colours and most of the mess.
+For comparison, here's [the bench in July](/meet-bob-and-manny/#everyone-gets-a-job), before the colours and most of the mess.
 
 Not all of it is mess, though. The heavy things under the shelves are there to keep the printers stable, which I learned the hard way [back at the start](/sir-prints-a-lot/#fixing-the-bench).
 

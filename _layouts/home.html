@@ -21,7 +21,7 @@ layout: default
     {% for post in entries %}
     <li class="card" style="--accent: {{ post.colour | default: '#ff6b3d' }}">
       <a href="{{ post.url | relative_url }}" class="card-link">
-        {% assign cimg = post.card_image | default: post.image %}{% if cimg %}<img class="card-img" src="{{ cimg | relative_url }}" alt="" loading="lazy">{% else %}<div class="card-img card-pattern" aria-hidden="true"><span>{{ post.chapter | prepend: '0' | slice: -2, 2 }}</span></div>{% endif %}
+        {% assign cimg = post.card_image %}{% if cimg %}<img class="card-img" src="{{ cimg | relative_url }}" alt="" loading="lazy">{% else %}<div class="card-img card-pattern" aria-hidden="true"><span>{{ post.chapter | prepend: '0' | slice: -2, 2 }}</span></div>{% endif %}
         <div class="card-body">
           <p class="card-meta mono">Layer {{ post.chapter | prepend: '0' | slice: -2, 2 }} · {{ post.when }}</p>
           <h3 class="card-title">{{ post.title }}</h3>
