@@ -2,7 +2,7 @@
 title: A hundred rolls, and a profile for every one
 chapter: 5
 date: 2026-12-17 20:03:00 +1100
-when: July – December 2026
+when: Then – now
 printers: [Trevor, Bob, Manny]
 filament: Jayo, Elegoo, eSUN, CC3D, Bambu and more
 colour: "#f5c542"
