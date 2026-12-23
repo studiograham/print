@@ -45,6 +45,8 @@ Then, partway through the second attempt, Manny ran out of filament and carried 
 
 <figure class="photo"><img src="/assets/photos/outage-skull-colour-change.jpg" alt="Manny's second purple skull, with the newest layers at the top printed in blue"><figcaption>Purple, until it wasn't.</figcaption></figure>
 
+<figure class="photo"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/rD3h_zvyaDQ" title="Timelapse of Manny, with orange trim, printing a Psittacosaurus skull that starts purple and changes to blue partway up" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="aspect-ratio: 64 / 45"></iframe><figcaption>Manny's Psittacosaurus, finished in two colours. Watch for the change about halfway through.</figcaption></figure>
+
 ## What tripped it?
 
 I still don't know what tripped the breaker. It probably wasn't the printers, though. One of them runs through a smart plug that logs its power use, and the log was steady at about 95 watts right up until it stopped, some time between 1:57 and 2:07am. All three together would only have been using about 250 watts, which is less than a lot of kitchen appliances.
