@@ -47,6 +47,10 @@ A lot of my filament is Jayo. The catch is that Jayo spools have a bigger centre
 
 ## Trevor joins the club
 
+This was the bench on 21 July, with all three of them on it.
+
+<figure class="photo"><img src="/assets/photos/bench-bob-manny-trevor.jpg" alt="Two white and grey A1 printers side by side on a cluttered garage bench, each with rolls of filament on an AMS Lite, and part of a third printer with a purple roll at the far right"><figcaption>21 July 2026. Bob on the left and Manny on the right, before they got their colour accents. Trevor is on the far right.</figcaption></figure>
+
 On **24 July 2026** I bought an AMS Lite for Trevor as well. From then on Trevor wasn't just the test bed any more. He's a full member of the 3D printer club, printing in multiple colours like the other two.
 
 <div class="callout">
