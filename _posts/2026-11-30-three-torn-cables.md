@@ -1,6 +1,6 @@
 ---
 title: Three printers, three torn cables
-chapter: 10
+chapter: 11
 date: 2026-11-30 20:00:00 +1100
 when: Late November – December 2026
 printers: [Trevor, Manny, Bob]
@@ -46,6 +46,6 @@ If I'd ordered another cable for Bob, it would have arrived around the same time
 The message blames the filament cutter first and only gets to the sensor at the end. If you see this one just after you've had the extruder apart, check the cable before you go looking for a jammed blade.
 
 <div class="callout">
-<span class="callout-label">Lesson 10</span>
+<span class="callout-label">Lesson 11</span>
 <p>Before you pull anything apart, find the thinnest cable and work out how not to tear it. Then remember that for the next printer.</p>
 </div>

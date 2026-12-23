@@ -1,6 +1,6 @@
 ---
 title: "“Can you print me one?” Requests from work"
-chapter: 13
+chapter: 14
 date: 2026-12-18 01:30:00 +1100
 when: December 2026
 printers: [Bob]
@@ -28,6 +28,6 @@ Some of the pieces have overhangs that can't print on thin air, so they needed s
 A request from someone else is different from printing for yourself. You're working to their idea of how it should look, and a long print keeps a printer busy for most of a day.
 
 <div class="callout">
-<span class="callout-label">Lesson 13</span>
+<span class="callout-label">Lesson 14</span>
 <p>Check the time estimate in the slicer before you say yes. A 7.4-hour print takes a printer out of action for most of a day.</p>
 </div>

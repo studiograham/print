@@ -1,6 +1,6 @@
 ---
 title: Just one more Goofy Eyes
-chapter: 8
+chapter: 9
 date: 2026-09-20 20:00:00 +1000
 when: September 2026
 colour: "#8f7fe0"
@@ -40,6 +40,6 @@ In my defence, they're for Murphy. I may have mentioned that.
 Murphy has since picked [her favourite prints](/murphys-favourite-prints/), and all three are Goofy Eyes. I'm counting that as a win. Animals like these went on to fill [her shop](/setting-up-murphys-shop/), so it was research all along.
 
 <div class="callout">
-<span class="callout-label">Lesson 08</span>
+<span class="callout-label">Lesson 09</span>
 <p>"It's for the kids" will cover the first few. After that, you need a bigger shelf and a very patient partner.</p>
 </div>

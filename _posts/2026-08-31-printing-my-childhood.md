@@ -1,6 +1,6 @@
 ---
 title: Printing my childhood
-chapter: 7
+chapter: 8
 date: 2026-08-31 20:00:00 +1000
 when: Late August 2026
 colour: "#f08a9b"
@@ -53,6 +53,6 @@ It made troubleshooting less of a mystery too. When something came out wrong, I 
 The worms aren't perfect. There are rough patches on the bazooka and a few stray hairs on the Uzis. I wouldn't have known where to begin with any of them in June.
 
 <div class="callout">
-<span class="callout-label">Lesson 07</span>
+<span class="callout-label">Lesson 08</span>
 <p>A lot of a good print is decided in the slicer. Before you hit print, check which way up it is and what's touching the plate.</p>
 </div>

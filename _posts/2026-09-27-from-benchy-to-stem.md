@@ -1,6 +1,6 @@
 ---
 title: From Benchy to STEM
-chapter: 9
+chapter: 10
 date: 2026-09-27 20:00:00 +1000
 when: June – September 2026
 colour: "#7a4fd0"
@@ -42,6 +42,6 @@ The white one below is the [Spherical Parallel Manipulator](https://makerworld.c
 <figure class="photo" style="max-width: 560px"><img src="/assets/photos/stem-red-bead-mechanism.jpg" alt="A white 3D printed mechanism with curved, jointed arms on a round ridged base, and a thin spike in the middle with a small red bead on its tip"><figcaption>The Spherical Parallel Manipulator. Curved arms, a lot of joints and one red bead.</figcaption></figure>
 
 <div class="callout">
-<span class="callout-label">Lesson 09</span>
+<span class="callout-label">Lesson 10</span>
 <p>Print the boat before the big job. And find out what a good one looks like first.</p>
 </div>

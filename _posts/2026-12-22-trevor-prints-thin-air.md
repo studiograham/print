@@ -1,6 +1,6 @@
 ---
 title: Trevor prints thin air
-chapter: 16
+chapter: 17
 date: 2026-12-22 21:30:00 +1100
 when: December 2026
 printers: [Trevor]
@@ -46,6 +46,6 @@ A Benchy is a short print, though. The real test is the file that kept failing, 
 **Update, 23 December:** he did it. Trevor printed the Ankylosaurus skull all the way to the end, [and he had to survive a power cut to do it](/three-prints-one-breaker/).
 
 <div class="callout">
-<span class="callout-label">Lesson 16</span>
+<span class="callout-label">Lesson 17</span>
 <p>When the filament stops, look at the end of it before you change any settings. And don't rule out a part just because it's new.</p>
 </div>
