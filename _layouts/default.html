@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="{{ site.title }}">
 {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
 <link rel="preload" href="{{ '/assets/fonts/space-grotesk-latin-700-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body class="{{ page.layout }}">
