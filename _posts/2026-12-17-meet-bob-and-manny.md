@@ -6,6 +6,9 @@ when: Late June – July 2026
 printers: [Bob, Manny, Trevor]
 filament: Multi-colour, via AMS Lite
 colour: "#2bb5a3"
+image: /assets/photos/bench-bob-manny-trevor.jpg
+image_alt: Two white and grey A1 printers side by side on a cluttered garage bench, each with rolls of filament on an AMS Lite, and part of a third printer with a purple roll at the far right
+image_caption: 21 July 2026. Bob on the left and Manny on the right, before they got their colour accents. Trevor is on the far right.
 summary: Two full-size A1s with AMS Lite join the garage, and a month later Trevor gets an AMS Lite of his own.
 ---
 By the end of June, Trevor had company. Two Bambu Lab A1s arrived, each with an **AMS Lite**, and they were named **Bob** and **Manny**.
@@ -46,10 +49,6 @@ The most important rule is the first one. **Every new filament goes through Trev
 A lot of my filament is Jayo. The catch is that Jayo spools have a bigger centre hole than the AMS Lite expects, so they don't sit properly in it. The fix was to print **hub adapters** that fill the gap. Printing parts to improve the printer is one of the best things about this hobby.
 
 ## Trevor joins the club
-
-This was the bench on 21 July, with all three of them on it.
-
-<figure class="photo"><img src="/assets/photos/bench-bob-manny-trevor.jpg" alt="Two white and grey A1 printers side by side on a cluttered garage bench, each with rolls of filament on an AMS Lite, and part of a third printer with a purple roll at the far right"><figcaption>21 July 2026. Bob on the left and Manny on the right, before they got their colour accents. Trevor is on the far right.</figcaption></figure>
 
 On **24 July 2026** I bought an AMS Lite for Trevor as well. From then on Trevor wasn't just the test bed any more. He's a full member of the 3D printer club, printing in multiple colours like the other two.
 
