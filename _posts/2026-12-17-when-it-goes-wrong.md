@@ -1,6 +1,6 @@
 ---
 title: "When it goes wrong: jams, cables and a bent hotend"
-chapter: 9
+chapter: 10
 date: 2026-12-17 20:05:00 +1100
 when: Late November – early December 2026
 printers: [Trevor, Bob]
@@ -57,6 +57,6 @@ Trevor's accident came from one bad first layer. When a first layer won't stick,
 Glue is the last step, not the first. ([Manny got there in July](/manny-wont-stick/).) If you start with glue, you hide the real problem.
 
 <div class="callout">
-<span class="callout-label">Lesson 09</span>
+<span class="callout-label">Lesson 10</span>
 <p>The first layer decides everything. If it doesn't look right, stop the print before it becomes a bigger problem.</p>
 </div>

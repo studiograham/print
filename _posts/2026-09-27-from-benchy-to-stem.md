@@ -1,13 +1,13 @@
 ---
 title: From Benchy to STEM
-chapter: 18
-date: 2026-12-23 18:00:00 +1100
-when: June to December 2026
+chapter: 9
+date: 2026-09-27 20:00:00 +1000
+when: June – September 2026
 colour: "#7a4fd0"
 image: /assets/photos/benchy-first-and-latest.jpg
 image_alt: Three 3D printed Benchy boats on a black background, a blue and pink one on the left, a white one with eyes in the middle, and a purple and black one on the right
 image_caption: My first Benchy is on the left. The latest is on the right.
-summary: My third print ever was a little boat. I still print one before anything that matters.
+summary: My third print ever was a little boat. I've printed plenty more since.
 ---
 A Benchy is the little boat that everyone uses as a test print. I print one before any real print when something has changed:
 
@@ -15,7 +15,7 @@ A Benchy is the little boat that everyone uses as a test print. I print one befo
 - when a part has been replaced
 - when something failed and I want to know that it's really fixed
 
-If the boat comes out right, the real print can go on. It's what I did when [Trevor was printing thin air](/trevor-prints-thin-air/).
+If the boat comes out right, the real print can go on. I did the same later on, when [Trevor was printing thin air](/trevor-prints-thin-air/).
 
 ## It must be OK
 
@@ -42,6 +42,6 @@ The white one below is the [Spherical Parallel Manipulator](https://makerworld.c
 <figure class="photo" style="max-width: 560px"><img src="/assets/photos/stem-red-bead-mechanism.jpg" alt="A white 3D printed mechanism with curved, jointed arms on a round ridged base, and a thin spike in the middle with a small red bead on its tip"><figcaption>The Spherical Parallel Manipulator. Curved arms, a lot of joints and one red bead.</figcaption></figure>
 
 <div class="callout">
-<span class="callout-label">Lesson 18</span>
+<span class="callout-label">Lesson 09</span>
 <p>Print the boat before the big job. And find out what a good one looks like first.</p>
 </div>
