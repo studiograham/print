@@ -37,6 +37,8 @@ When the power goes, the motors let go and the bed goes cold. On restart the pri
 
 I don't know which of those got Bob and Manny. I restarted both skulls from the beginning and they've been lining up properly since, so it doesn't look like anything is wrong with the printers.
 
+<figure class="photo"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/WDl6MrU_sTo" title="Timelapse of Bob, with green trim, printing a red and black Protoceratops skull from the first layer to the last" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="aspect-ratio: 64 / 45"></iframe><figcaption>Bob's second go at his Protoceratops, all the way to the end this time.</figcaption></figure>
+
 ## Insult to injury
 
 Then, partway through the second attempt, Manny ran out of filament and carried on in a different colour. Oops.
