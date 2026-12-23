@@ -1,6 +1,6 @@
 ---
 title: Printing for the school Father's Day stall
-chapter: 4
+chapter: 5
 date: 2026-12-17 20:04:00 +1100
 when: August – September 2026
 printers: [Bob, Manny]
@@ -38,6 +38,6 @@ For Bob's queue I put a thin layer of glue stick on the plate before small parts
 Five designs across two printers is more than I can keep in my head. I set up a Notion database for the stall with one row per print, so I could see what was done, what was on which printer and what was still waiting.
 
 <div class="callout">
-<span class="callout-label">Lesson 04</span>
+<span class="callout-label">Lesson 05</span>
 <p>Once you have more than one printer, the hard part isn't printing. It's deciding what goes where, and writing it down.</p>
 </div>

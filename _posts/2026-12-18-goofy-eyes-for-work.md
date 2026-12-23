@@ -1,6 +1,6 @@
 ---
 title: A shelf of Goofy Eyes for work
-chapter: 8
+chapter: 9
 date: 2026-12-18 01:31:00 +1100
 when: December 2026
 printers: [Trevor, Bob, Manny]
@@ -37,6 +37,6 @@ This was a whole-fleet project. Trevor, Bob and Manny all had a hand in it, and 
 Getting them onto the printers varied too. Some models printed **straight from Bambu Handy** on my phone, with no changes at all. Others needed some **finessing in Bambu Studio** before they were ready to go.
 
 <div class="callout">
-<span class="callout-label">Lesson 08</span>
+<span class="callout-label">Lesson 09</span>
 <p>With more than one printer, a big batch is a planning job. Decide which parts go on which printer before you start, and they can all run at once.</p>
 </div>

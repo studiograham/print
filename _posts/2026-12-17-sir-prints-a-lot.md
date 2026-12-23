@@ -23,7 +23,7 @@ The whole filament collection was three rolls:
 - Black PLA+
 - White PETG
 
-At the time I didn't really know the difference between them. I do now (see Layer 03).
+At the time I didn't really know the difference between them. I do now (see Layer 04).
 
 ## The first print
 
