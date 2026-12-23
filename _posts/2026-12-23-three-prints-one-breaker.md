@@ -55,6 +55,8 @@ So something else on the circuit is the suspect, and I'm still looking.
 
 Trevor has had a [bent hotend](/when-it-goes-wrong/), and then he spent a night [printing thin air](/trevor-prints-thin-air/). If you'd asked me which printer would survive a blackout, I wouldn't have picked him.
 
+<figure class="photo"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/wuem8wzzADE" title="Timelapse of Trevor printing the Ankylosaurus skull, with a grey File Missing section in the middle, ending when the power went out" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="aspect-ratio: 14 / 9"></iframe><figcaption>Trevor's timelapse, up to the moment the power went out. The power cut damaged that too, which is why part of it is missing.</figcaption></figure>
+
 He resumed, lined himself up and finished his Ankylosaurus, the same skull he'd given up on so close to the end when he was air printing. There's an obvious layer line in the first third of the print where he stopped and started, but it's not terrible. The jaw was the last piece to print.
 
 <figure class="photo"><img src="/assets/photos/outage-trevor-finished-skull.jpg" alt="The finished Ankylosaurus skull in blue, purple and pink on a black display stand"><figcaption>The finished Ankylosaurus. One out of three. Well done, Trevor.</figcaption></figure>

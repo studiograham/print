@@ -25,6 +25,8 @@ Don't date a post later than today, or Jekyll will hold it back until that date 
    `<figure class="photo"><img src="/assets/photos/bench-brackets.jpg" alt="Describe the photo"><figcaption>Caption</figcaption></figure>`
 
    To keep a tall photo from filling the screen, use `<figure class="photo" style="max-width: 520px">`.
+4. For a YouTube video inside the text (swap in the ID from the end of its link):
+   `<figure class="photo"><iframe class="yt" src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Describe the video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><figcaption>Caption</figcaption></figure>`
 
 Every post starts with a coloured banner showing its layer number, made from `chapter` and `colour`.
 There are no cover photos or videos at the top of posts: put them in the text instead.

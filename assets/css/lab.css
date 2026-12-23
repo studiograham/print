@@ -152,6 +152,7 @@ img { max-width: 100%; height: auto; display: block; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 28px 0 8px; }
 .gallery figure, .photo { margin: 0; }
 .gallery img, .photo img { margin: 0; width: 100%; }
+.yt { display: block; width: 100%; aspect-ratio: 16 / 9; border: 2px solid var(--line); border-radius: var(--radius); background: #000; }
 .gallery img { aspect-ratio: 3 / 4; object-fit: cover; }
 .gallery figcaption, .photo figcaption { font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--muted); margin-top: 8px; }
 .photo { margin: 28px 0; }
