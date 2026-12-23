@@ -3,7 +3,7 @@ title: "When it goes wrong: jams, cables and a bent hotend"
 chapter: 5
 date: 2026-12-17 20:05:00 +1100
 when: July – December 2026
-printers: [Trevor, Bob]
+printers: [Trevor, Bob, Manny]
 filament: Whatever was loaded at the time
 colour: "#e5484d"
 card_image: /assets/photos/trevor-hotend-front.jpg
@@ -30,6 +30,27 @@ The likely cause is how it's mounted. Bob's AMS sits overhead, and when the prin
 ## A firmware update that broke things
 
 After one firmware update, Bob and Trevor started failing to connect and download jobs. I rolled both back to the previous firmware and they worked normally again straight away. Worth remembering before updating all three printers at once.
+
+## Manny won't stick
+
+On 11 July, nothing would stick to Manny's plate. The first layer kept coming loose, and he'd drag it around in a long red string with a blob stuck under the nozzle.
+
+<figure class="photo"><video controls muted loop playsinline preload="metadata" width="1280" height="720" poster="/assets/photos/manny-not-sticking.jpg" aria-label="Manny's print head moving over the plate with a red blob under the nozzle and a loose red string around it" style="display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: var(--radius)"><source src="/assets/video/manny-not-sticking.mp4" type="video/mp4"></video><figcaption>Manny, taking his first layer for a walk.</figcaption></figure>
+
+I tried to figure out why, and eventually resorted to a glue stick.
+
+<div class="gallery">
+  <figure><img src="/assets/photos/manny-crumpled-first-layer.jpg" alt="A small red rectangle on the build plate, with its middle crumpled and lifting"><figcaption>A first layer giving up.</figcaption></figure>
+  <figure><img src="/assets/photos/manny-purge-line.jpg" alt="A thick red purge line on the front edge of the build plate"><figcaption>The purge line. This bit stuck.</figcaption></figure>
+  <figure><img src="/assets/photos/manny-glue-stick-plate.jpg" alt="Manny's build plate smeared with patches of blue glue stick"><figcaption>The last resort. Blue so you can see where you've been.</figcaption></figure>
+</div>
+
+It worked. This was the print that finally came good after all that: a launch tower for my Lego rocket. The whole thing took about two weeks.
+
+<div class="gallery" style="grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px">
+  <figure><img src="/assets/photos/manny-red-tower.jpg" style="aspect-ratio: auto" alt="A tall red lattice tower, 3D printed in sections, standing on a grey base"><figcaption>The tower, mid-build.</figcaption></figure>
+  <figure><img src="/assets/photos/lego-rocket-launch-tower.jpg" style="aspect-ratio: auto" alt="The finished red launch tower, with its crane and arms, standing behind a white Lego Saturn V rocket in a lit display cabinet"><figcaption>Finished, with the Lego Saturn V.</figcaption></figure>
+</div>
 
 ## Trevor's bad day
 
