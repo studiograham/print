@@ -37,7 +37,11 @@ Most people would print a few more small, simple things while they worked out wh
 
 <figure class="photo"><img src="/assets/photos/first-triceratops.jpg" alt="A pink and blue silk triceratops skull part way through printing on the A1 Mini, held up by tree supports, with bits of filament scattered over the bench"><figcaption>Print number two. Horns, frill and no beak.</figcaption></figure>
 
-The beak fell off part way through. He carried on without it.
+The beak was knocked off part way through. He carried on without it.
+
+You can see it happen in the timelapse. At 33 seconds, watch the far side of the plate.
+
+<figure class="photo"><video controls muted playsinline preload="metadata" width="1280" height="824" poster="/assets/photos/first-triceratops-timelapse.jpg" aria-label="Timelapse of the triceratops skull printing, seen from behind the frill" style="display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: var(--radius)"><source src="/assets/video/first-triceratops-timelapse.mp4" type="video/mp4"></video><figcaption>The whole skull in 39 seconds, seen from behind.</figcaption></figure>
 
 <figure class="photo" style="max-width: 420px"><img src="/assets/photos/first-triceratops-beak.jpg" alt="Fingers holding the small broken-off triceratops beak, still attached to its support"><figcaption>The beak, still on its support.</figcaption></figure>
 
