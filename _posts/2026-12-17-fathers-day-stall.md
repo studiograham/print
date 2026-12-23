@@ -9,7 +9,7 @@ colour: "#7a6cf0"
 image: /assets/photos/fathers-day-goofy-eyes.jpg
 image_alt: Three 3D printed Goofy Eyes figures with bulging eyes, Optimus Prime, a silver Mechagodzilla and Darth Vader holding a wobbly red lightsaber
 image_caption: Goofy Eyes Optimus Prime, Mechagodzilla and Darth Vader.
-summary: Five designs, two printers, one deadline and a Notion board to keep track of it all.
+summary: Six designs, two printers, one deadline and a Notion board to keep track of it all.
 ---
 Father's Day in Australia is the first Sunday in September, and the school runs a stall where kids can buy a present for their dad (or grandad, or uncle). This year some of the stock came out of our garage.
 
@@ -27,6 +27,8 @@ In priority order:
 
 The order mattered. If time or filament ran short, the top of the list got printed and the bottom didn't.
 
+**Goofy Eyes Mechagodzilla** made it to the stall as well, which took it to six designs. All three Goofy Eyes characters were donated.
+
 ## Splitting the work
 
 With a batch this size, routing made the difference:
@@ -38,7 +40,7 @@ For Bob's queue I put a thin layer of glue stick on the plate before small parts
 
 ## Tracking it in Notion
 
-Five designs across two printers is more than I can keep in my head. I set up a Notion database for the stall with one row per print, so I could see what was done, what was on which printer and what was still waiting.
+Six designs across two printers is more than I can keep in my head. I set up a Notion database for the stall with one row per print, so I could see what was done, what was on which printer and what was still waiting.
 
 <div class="callout">
 <span class="callout-label">Lesson 06</span>
