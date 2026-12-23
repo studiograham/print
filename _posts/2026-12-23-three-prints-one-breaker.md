@@ -28,15 +28,25 @@ Bob and Manny both came back slightly out of line. Everything after the restart 
 
 <figure class="photo"><img src="/assets/photos/outage-purple-skull-shift.jpg" alt="Close-up of the purple skull, where the newest layers stick out past the edge of the layers below"><figcaption>Up close. The new layers hang over the edge of the old ones.</figcaption></figure>
 
+<figure class="photo"><img src="/assets/photos/outage-failed-purple.jpg" alt="The failed purple skull off the printer, cut off flat partway up with its supports still attached"><figcaption>Failed skull number one. It was meant to have a top.</figcaption></figure>
+
+<figure class="photo"><img src="/assets/photos/outage-failed-red.jpg" alt="The failed red and black skull off the printer, with the grid of infill showing where it stopped"><figcaption>Failed skull number two, with its insides on show.</figcaption></figure>
+
 ## Why they shifted
 
 When the power goes, the motors let go and the bed goes cold. On restart the printer has to find its position again, and it only has to be slightly wrong for the rest of the print to be wrong too. A print can also come loose from the plate as it cools.
 
-I don't know which of those got Bob and Manny. I restarted both skulls from the beginning and they've been fine since, so it doesn't look like anything is wrong with the printers.
+I don't know which of those got Bob and Manny. I restarted both skulls from the beginning and they've been lining up properly since, so it doesn't look like anything is wrong with the printers.
+
+## Insult to injury
+
+Then, partway through its second attempt, one of the skulls ran out of filament and carried on in a different colour. Oops.
+
+<figure class="photo"><img src="/assets/photos/outage-skull-colour-change.jpg" alt="A purple skull on the orange-trimmed A1, with the newest layers at the top printed in blue"><figcaption>Purple, until it wasn't.</figcaption></figure>
 
 ## What tripped it?
 
-I don't know that yet either. It probably wasn't the printers, though. One of them runs through a smart plug that logs its power use, and the log was steady at about 95 watts right up until it stopped, some time between 1:57 and 2:07am. All three together would only have been using about 250 watts, which is less than a lot of kitchen appliances.
+I still don't know what tripped the breaker. It probably wasn't the printers, though. One of them runs through a smart plug that logs its power use, and the log was steady at about 95 watts right up until it stopped, some time between 1:57 and 2:07am. All three together would only have been using about 250 watts, which is less than a lot of kitchen appliances.
 
 So something else on the circuit is the suspect, and I'm still looking.
 
@@ -46,7 +56,7 @@ So something else on the circuit is the suspect, and I'm still looking.
 
 Trevor has had a [bent hotend](/when-it-goes-wrong/), and then he spent a night [printing thin air](/trevor-prints-thin-air/). If you'd asked me which printer would survive a blackout, I wouldn't have picked him.
 
-He resumed, lined himself up and finished his Ankylosaurus. There's an obvious layer line in the first third of the print where he stopped and started, but it's not terrible. The jaw was the last piece to print.
+He resumed, lined himself up and finished his Ankylosaurus, the same skull he'd given up on so close to the end when he was air printing. There's an obvious layer line in the first third of the print where he stopped and started, but it's not terrible. The jaw was the last piece to print.
 
 <figure class="photo"><img src="/assets/photos/outage-trevor-finished-skull.jpg" alt="The finished Ankylosaurus skull in blue, purple and pink on a black display stand"><figcaption>The finished Ankylosaurus. One out of three. Well done, Trevor.</figcaption></figure>
 

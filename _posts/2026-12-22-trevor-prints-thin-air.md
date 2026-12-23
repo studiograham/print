@@ -6,6 +6,9 @@ when: December 2026
 printers: [Trevor]
 filament: Jayo/Sovol Silk PLA
 colour: "#ff6b3d"
+image: /assets/photos/trevor-air-printed-skull.jpg
+image_alt: An unfinished blue and purple Ankylosaurus skull, with ragged broken layers along the top where the filament stopped
+image_caption: Trevor's Ankylosaurus skull. So very close to the end when the filament stopped.
 summary: A new hotend, a new sensor, and a printer that kept going with nothing coming out. Then, finally, a Benchy.
 ---
 When we last left Trevor, he had a [bent hotend and a coating of PLA](/when-it-goes-wrong/). Since then he's had a new hotend and a new filament sensor. That should have been the end of it.
@@ -39,6 +42,8 @@ It came out clean, and in silk, the same type of filament that had been failing 
 Probably. The best guess is that the previous hotend was partly blocked. It could let a little filament through when I pressed a button, but it couldn't keep up with a whole print.
 
 A Benchy is a short print, though. The real test is the file that kept failing, and that's next on Trevor's plate.
+
+**Update, 23 December:** he did it. Trevor printed the Ankylosaurus skull all the way to the end, [and he had to survive a power cut to do it](/three-prints-one-breaker/).
 
 <div class="callout">
 <span class="callout-label">Lesson 10</span>
