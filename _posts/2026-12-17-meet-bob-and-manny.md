@@ -17,6 +17,14 @@ Here's what the full-size A1s added:
 
 Having two of them also means long jobs can be split across both and finish in half the time.
 
+## Bob's first spaghetti
+
+It didn't take Bob long to fail his first print. On 28 June I checked the bench camera and found this.
+
+<figure class="photo"><img src="/assets/photos/bob-first-failed-print.jpg" alt="Bench camera view of Bob, still in plain white and grey, with loose strands of grey filament tangled around half-finished parts and spread over the bench"><figcaption>Bob, 28 June 2026. That is not what the model looked like.</figcaption></figure>
+
+It's called **spaghetti**, for obvious reasons. When there's nothing solid under the nozzle, the printer keeps going anyway and squirts filament into the air. It doesn't know anything is wrong. It just makes pasta.
+
 ## Everyone gets a job
 
 With three printers, I needed some rules about which one prints what. At the start, this is how it worked:
