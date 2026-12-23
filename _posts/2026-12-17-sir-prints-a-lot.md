@@ -25,6 +25,34 @@ The whole filament collection was three rolls:
 
 At the time I didn't really know the difference between them. I do now (see Layer 03).
 
+## A very ambitious second print
+
+Most people would print something small and simple while they worked out what they were doing. Trevor's second print, ever, was a triceratops skull.
+
+<figure class="photo"><img src="/assets/photos/first-triceratops.jpg" alt="A pink and blue silk triceratops skull part way through printing on the A1 Mini, held up by tree supports, with bits of filament scattered over the bench"><figcaption>Print number two. Horns, frill and no beak.</figcaption></figure>
+
+The beak fell off part way through. He carried on without it.
+
+<figure class="photo" style="max-width: 420px"><img src="/assets/photos/first-triceratops-beak.jpg" alt="Fingers holding the small broken-off triceratops beak, still attached to its support"><figcaption>The beak, still on its support.</figcaption></figure>
+
+## Snail trails and poop
+
+Then there were the things nobody had warned me about. Why was he drawing a snail trail along the front of the plate? And why was he pooping?
+
+Both are normal. The snail trail is the **purge line**, which gets the filament flowing before the print starts. The poop is old filament being pushed out of the nozzle and dropped off the side.
+
+Then I got my first slicing error, just to round things off.
+
+<div class="gallery">
+  <figure><img src="/assets/photos/first-purge-line.jpg" alt="A short blue and pink line of filament along the front edge of an empty build plate"><figcaption>The snail trail.</figcaption></figure>
+  <figure><img src="/assets/photos/first-printer-poop.jpg" alt="A small curl of pink and blue filament hanging from the nozzle at the side of the printer"><figcaption>The poop.</figcaption></figure>
+  <figure><img src="/assets/photos/first-slicing-error.jpg" alt="The Bambu Handy app showing a printer named Sir Prints-a-Lot and the message: Slicing for the print job failed"><figcaption>The first slicing error, back when he was still Sir Prints-a-Lot.</figcaption></figure>
+</div>
+
+It wasn't all confusion. This flexi octopus is from the same early days.
+
+<figure class="photo"><img src="/assets/photos/first-flexi-octopus.jpg" alt="A pink and purple flexi octopus with eight jointed legs spread out on the build plate, part way through printing"><figcaption>Eight legs, all still attached.</figcaption></figure>
+
 ## Everything failed, and it wasn't the printer
 
 The first prints did not go well. They kept failing, and as a beginner I assumed it was something I was doing wrong.
