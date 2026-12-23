@@ -24,6 +24,7 @@ Don't date a post later than today, or Jekyll will hold it back until that date 
    image: /assets/photos/trevor-hotend.jpg
    image_alt: Trevor's hotend wrapped in PLA
    image_caption: Optional caption
+   image_width: 720px   (optional, keeps a tall photo from filling the screen)
    ```
 3. For a photo inside the text:
    `![Describe the photo](/assets/photos/bench-brackets.jpg)`

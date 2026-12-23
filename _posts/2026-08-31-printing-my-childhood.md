@@ -4,9 +4,10 @@ chapter: 7
 date: 2026-08-31 20:00:00 +1000
 when: Late August 2026
 colour: "#f08a9b"
-image: /assets/photos/worms-twin-uzis.jpg
-image_alt: A pink 3D printed Worms character with bulging eyes, a huge toothy grin and its tongue out, holding a dark blue toy Uzi in each hand
-image_caption: Late August 2026. Calm and measured, as always.
+image: /assets/photos/worms-holy-hand-grenade.jpg
+image_width: 720px
+image_alt: A pink 3D printed Worms character in a green army helmet, mouth wide open, holding up a gold grenade with a cross on top and pointing to the side
+image_caption: The Holy Hand Grenade worm, late August 2026. Calm and measured, as always.
 summary: Four heavily armed worms, a Duke Nukem sign, and getting the hang of rotation, print faces and multi-colour plates.
 ---
 By late August I'd worked out something dangerous. If I loved it as a kid, someone has probably made a 3D model of it.
@@ -15,14 +16,13 @@ By late August I'd worked out something dangerous. If I loved it as a kid, someo
 
 Take **Worms**, the game where small pink worms with silly voices blow each other to bits. I didn't stop at one.
 
+<figure class="photo"><img src="/assets/photos/worms-twin-uzis.jpg" alt="A pink 3D printed worm with bulging eyes, a huge toothy grin and its tongue out, holding a dark blue toy Uzi in each hand"><figcaption>Twin Uzis. One was never going to be enough.</figcaption></figure>
+
 <figure class="photo"><img src="/assets/photos/worms-bazooka.jpg" alt="A pink 3D printed worm with heavy black eyebrows, one eye shut and its tongue out, aiming a big green bazooka"><figcaption>The bazooka. Wind not accounted for.</figcaption></figure>
 
-<div class="gallery" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))">
-  <figure><img src="/assets/photos/worms-shotgun.jpg" alt="A pink 3D printed worm with half-closed eyes and a smirk, pointing a silver and brown shotgun"><figcaption>The shotgun. He's done this before.</figcaption></figure>
-  <figure><img src="/assets/photos/worms-holy-hand-grenade.jpg" alt="A pink 3D printed worm in a green army helmet, mouth wide open, holding up a gold grenade with a cross on top and pointing to the side"><figcaption>The Holy Hand Grenade.</figcaption></figure>
-</div>
+<figure class="photo" style="max-width: 460px"><img src="/assets/photos/worms-shotgun.jpg" alt="A pink 3D printed worm with half-closed eyes and a smirk, pointing a silver and brown shotgun"><figcaption>The shotgun. He's done this before.</figcaption></figure>
 
-The one with the Holy Hand Grenade went on to make [my list of favourite prints](/lukes-favourite-prints/).
+The one at the top, with the Holy Hand Grenade, went on to make [my list of favourite prints](/lukes-favourite-prints/).
 
 ## Come get some
 
