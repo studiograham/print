@@ -1,6 +1,6 @@
 ---
 title: Setting up Little Layers, Murphy's shop
-chapter: 10
+chapter: 11
 date: 2026-12-22 20:00:00 +1100
 when: December 2026
 printers: [Trevor, Bob, Manny]
@@ -23,7 +23,7 @@ When I went to open it, Safari said it couldn't find the server. The new address
 
 ## 37 pairs of eyes
 
-The first real stock was the **Goofy Eye Series**, designed by AGo3D and printed under licence. If you've read [Layer 09](/goofy-eyes-for-work/), you've met their relatives. The shop leaves out the movie characters, so there's no Darth Vader or Optimus Prime here.
+The first real stock was the **Goofy Eye Series**, designed by AGo3D and printed under licence. If you've read [Layer 10](/goofy-eyes-for-work/), you've met their relatives. The shop leaves out the movie characters, so there's no Darth Vader or Optimus Prime here.
 
 I photographed every model on the same dark cloth and dropped the photos into a folder, with the name of the animal as the file name. Those became the gallery: 37 characters, from an axolotl to a worm.
 
@@ -69,6 +69,6 @@ There's a matching business card design too, so Murphy can hand them out to her 
 You can see the whole gang in [the collection](https://shop.studiograham.net/goofy-eyes/).
 
 <div class="callout">
-<span class="callout-label">Lesson 10</span>
+<span class="callout-label">Lesson 11</span>
 <p>Photograph things so people can tell how big they are. A tiny octopus and a long dragon look the same size when each one fills the frame.</p>
 </div>

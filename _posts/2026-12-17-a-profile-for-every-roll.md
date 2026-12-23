@@ -1,6 +1,6 @@
 ---
 title: A hundred rolls, and a profile for every one
-chapter: 4
+chapter: 5
 date: 2026-12-17 20:03:00 +1100
 when: July – December 2026
 printers: [Trevor, Bob, Manny]
@@ -51,6 +51,6 @@ These are where I've landed for the ones I use most. Treat them as starting poin
 A hundred rolls is too many to remember. They live on a wheeled four-tier rack that holds 50 spools and they're all logged in **Bambu Handy** so I can check what I have from my phone.
 
 <div class="callout">
-<span class="callout-label">Lesson 04</span>
+<span class="callout-label">Lesson 05</span>
 <p>The data sheet is your starting point. A new profile isn't finished until it's printed something.</p>
 </div>
