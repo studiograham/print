@@ -7,6 +7,8 @@ permalink: /about/
 ---
 I'm Luke. I take photos over at [studiograham.net](https://www.studiograham.net/), and since June 2026 I've also been 3D printing. I'm not a designer and I don't do 3D modelling. I find models on MakerWorld, Printables and Thingiverse, and my part is getting them off the plate looking right. This blog is where I write down what worked, what didn't, and why.
 
+{% include three-printers.svg %}
+
 <div class="fleet">
   <div class="bot" style="--bot: #7a5cd6">
     <h3>Trevor</h3>
