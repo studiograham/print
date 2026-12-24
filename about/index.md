@@ -43,7 +43,7 @@ Manny is named after Manny Calavera from *Grim Fandango*, which is one of my fav
 
 - A reinforced garage bench with steel angle brackets, a cross plank and anti-vibration feet
 - A 4-tier wheeled spool rack that holds 50 rolls
-- A camera on the bench so I can check prints from inside the house
+- A camera on the bench so I can check prints from anywhere in the world
 - Bambu Studio for slicing, Bambu Handy for sending jobs and keeping track of filament
 
 ## Say hello
