@@ -35,9 +35,9 @@ My daughter has her own shop too. [Little Layers by Murphy](https://shop.studiog
 
 The first printer arrived as "Sir Prints-a-Lot". My daughter, who was eight at the time, decided that wasn't a proper name and renamed it Trevor. After that, every printer got a name, mostly so it's easy to tell which one anyone is talking about.
 
-Bob is Bob because I find the name funny, especially after hearing Rowan Atkinson pronounce it in *Blackadder*. It's also what they name the new Earth in *Titan A.E.*
+Bob is Bob because I find the name funny, especially after hearing Rowan Atkinson pronounce it in *Blackadder*. It's also what they name the new Earth in *Titan A.E.*, and I found that unreasonably funny.
 
-Manny is named after Manny Calavera from *Grim Fandango*.
+Manny is named after Manny Calavera from *Grim Fandango*, which is one of my favourite games of all time.
 
 ## The setup
 
