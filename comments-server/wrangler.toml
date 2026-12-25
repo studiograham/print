@@ -1,0 +1,15 @@
+name = "print-lab-comments"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://print.studiograham.net"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "print-lab-comments"
+database_id = "fc06f3a7-a78a-4ee6-8b36-d136d127368e"
+
+# Clears the scrambled visitor codes every day, just after midnight UTC.
+[triggers]
+crons = ["5 0 * * *"]

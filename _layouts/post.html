@@ -20,6 +20,7 @@ layout: default
   <div class="wrap narrow prose">
     {{ content }}
   </div>
+  {% if site.comments_server and site.comments_server != "" and page.comments != false %}{% include comments.html %}{% endif %}
   <nav class="wrap narrow pager mono" aria-label="More layers">
     {% assign entries = site.posts | sort: "chapter" %}
     {% for p in entries %}

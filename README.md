@@ -32,6 +32,12 @@ Every post starts with a coloured banner showing its layer number, made from `ch
 There are no cover photos or videos at the top of posts: put them in the text instead.
 A post without a `card_image` shows the same banner on its home page card.
 
+## Comments
+
+Every post has a comment box. Nothing appears until Luke publishes it from the moderation page.
+To turn comments off on one post, add `comments: false` to its front matter.
+How it works is in `comments-server/README.md`.
+
 ## What's where
 
 - `_posts/`: the blog posts, one Markdown file each
@@ -39,5 +45,7 @@ A post without a `card_image` shows the same banner on its home page card.
 - `index.md`: the intro text on the home page
 - `_layouts/`, `_includes/`: page templates
 - `assets/css/lab.css`: the look (colours are at the top)
+- `comments-server/`: the comment server, which runs on Cloudflare and isn't part of the site
+- `assets/js/comments.js`, `_includes/comments.html`: the comment box under each post
 - `assets/fonts/`: Space Grotesk and JetBrains Mono (both SIL Open Font Licence)
 - `CNAME`: tells GitHub Pages the site lives at print.studiograham.net

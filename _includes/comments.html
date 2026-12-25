@@ -1,0 +1,18 @@
+<section class="wrap narrow comments" id="comments" aria-labelledby="comments-heading" data-server="{{ site.comments_server | escape }}" data-post="{{ page.url | escape }}">
+  <h2 id="comments-heading">Comments</h2>
+  <noscript><p class="comments-note">Comments need JavaScript turned on.</p></noscript>
+  <p class="comments-note" data-status aria-live="polite">Loading comments…</p>
+  <ol class="comment-list" data-list hidden></ol>
+  <form class="comment-form" data-form hidden>
+    <h3>Leave a comment</h3>
+    <label for="c-name">Name <span>(a nickname is fine)</span></label>
+    <input id="c-name" name="name" maxlength="40" autocomplete="nickname" required>
+    <label for="c-body">Comment</label>
+    <textarea id="c-body" name="body" rows="4" maxlength="2000" required></textarea>
+    <div class="comment-trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="comments-note">Luke reads every comment before it appears here. Only your name and comment are kept, so please leave out personal details.</p>
+    <button type="submit">Send comment</button>
+    <p class="comment-result" data-result role="status"></p>
+  </form>
+</section>
+<script src="{{ '/assets/js/comments.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

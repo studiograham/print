@@ -9,6 +9,10 @@ baseurl: ""
 lang: en-AU
 timezone: Australia/Melbourne
 
+# Address of the comment server (see comments-server/README.md).
+# Leave empty to turn comments off everywhere.
+comments_server: "https://print-lab-comments.studiograham.workers.dev"
+
 permalink: /:title/
 markdown: kramdown
 kramdown:
@@ -25,5 +29,6 @@ defaults:
 exclude:
   - README.md
   - post-template.md
+  - comments-server
   - Gemfile
   - Gemfile.lock
