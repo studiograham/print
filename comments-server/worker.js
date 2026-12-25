@@ -6,6 +6,10 @@
 //   MOD_PASSWORD    secret, at least 12 characters, used to sign in at /moderate
 //   ALLOWED_ORIGIN  the Print Lab blog's address, https://print.studiograham.net
 //   PHOTO_ORIGIN    the photography site's address, https://www.studiograham.net
+//   SERVER_URL      this server's own address, for the link in alert emails
+//   RESEND_API_KEY  secret, optional: a resend.com key that sends the alert emails
+//   NOTIFY_EMAIL    secret, optional: where alerts go. With Resend's shared sender
+//                   this must be the address of the Resend account itself
 
 const MAX_NAME = 40;
 const MAX_BODY = 2000;
@@ -16,6 +20,7 @@ const MAX_WAITING = 300;        // stop accepting when this many are waiting
 const SESSION_DAYS = 90;
 const HOUR = 3600e3;
 const DAY = 24 * HOUR;
+const ALERT_GAP = 55 * 60e3;    // at most about one alert email an hour
 
 const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS comments (
@@ -33,6 +38,9 @@ const SCHEMA = [
   `CREATE INDEX IF NOT EXISTS hits_by_who ON hits (who, kind, at)`,
   `CREATE TABLE IF NOT EXISTS salts (day TEXT PRIMARY KEY, salt TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, expires INTEGER NOT NULL)`,
+  // One row: when the last alert was tried, the newest comment it covered, and any error.
+  `CREATE TABLE IF NOT EXISTS alerts (id INTEGER PRIMARY KEY CHECK (id = 1), tried INTEGER NOT NULL, seen INTEGER NOT NULL, error TEXT NOT NULL DEFAULT '')`,
+  `INSERT OR IGNORE INTO alerts (id, tried, seen) VALUES (1, 0, 0)`,
 ];
 
 let ready;
@@ -123,6 +131,48 @@ async function tidyUp(db) {
     db.prepare("DELETE FROM salts WHERE day <> ?").bind(today()),
     db.prepare("DELETE FROM sessions WHERE expires < ?").bind(Date.now()),
   ]);
+}
+
+// ---------- Email alerts ----------
+
+// Emails Luke about comments no alert has covered yet. The first goes straight
+// away. More within the hour are held for the hourly run, so a burst of spam
+// means one email, not hundreds. Only counts are sent, never names or comments.
+async function alertLuke(env) {
+  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL) return;
+  const db = env.DB;
+  const { results } = await db.prepare(
+    "SELECT id, post FROM comments WHERE status = 'waiting' AND id > (SELECT seen FROM alerts) ORDER BY id"
+  ).all();
+  if (!results.length) return;
+
+  // Only one request can claim the slot, even if several arrive together.
+  const now = Date.now();
+  const claim = await db.prepare("UPDATE alerts SET tried = ? WHERE tried < ?").bind(now, now - ALERT_GAP).run();
+  if (!claim.meta.changes) return;
+
+  const photo = results.filter((c) => PHOTO.test(c.post)).length;
+  const count = (n, blog) => (n ? [`${n} on ${blog}`] : []);
+  const total = results.length === 1 ? "1 new comment" : `${results.length} new comments`;
+  let error = "";
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
+      body: JSON.stringify({
+        from: "Blog comments <onboarding@resend.dev>",
+        to: [env.NOTIFY_EMAIL],
+        subject: `${total} waiting for you`,
+        text: `${total}: ${[...count(results.length - photo, "Print Lab"), ...count(photo, "Photography")].join(", ")}.\n\nRead, publish or delete:\n${env.SERVER_URL}/moderate\n`,
+      }),
+    });
+    if (!res.ok) error = `Resend answered ${res.status}`;
+  } catch {
+    error = "Couldn't reach Resend";
+  }
+  // After a failure "seen" stays put, so the hourly run tries again.
+  await db.prepare("UPDATE alerts SET error = ?, seen = ?").bind(error, error ? results[0].id - 1 : results.at(-1).id).run();
+  if (error) console.error(error);
 }
 
 // ---------- Public ----------
@@ -289,7 +339,7 @@ export default {
         if (!allowed) throw new Problem(403, "Wrong origin.");
         await prepare(env.DB);
         await addComment(request, env);
-        ctx.waitUntil(tidyUp(env.DB));
+        ctx.waitUntil(Promise.all([tidyUp(env.DB), alertLuke(env)]));
         return json({ ok: true }, 200, cors);
       }
       if (url.pathname.startsWith("/moderate/api/")) {
@@ -304,10 +354,11 @@ export default {
     }
   },
 
-  // Daily tidy, so visitor codes go even when nobody comments.
+  // Every hour: clear old visitor codes, and send any alert that was held back.
   async scheduled(_event, env) {
     await prepare(env.DB);
     await tidyUp(env.DB);
+    await alertLuke(env);
   },
 };
 
