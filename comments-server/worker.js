@@ -1,10 +1,11 @@
-// Comment server for the Print Lab blog. Runs on Cloudflare Workers (free plan)
+// Comment server for Luke's two blogs, Print Lab and photography. Runs on Cloudflare Workers (free plan)
 // with a D1 database bound as DB. See README.md in this folder.
 //
 // Settings:
 //   DB              D1 database binding
 //   MOD_PASSWORD    secret, at least 12 characters, used to sign in at /moderate
-//   ALLOWED_ORIGIN  the blog's address, e.g. https://print.studiograham.net
+//   ALLOWED_ORIGIN  the Print Lab blog's address, https://print.studiograham.net
+//   PHOTO_ORIGIN    the photography site's address, https://www.studiograham.net
 
 const MAX_NAME = 40;
 const MAX_BODY = 2000;
@@ -88,8 +89,12 @@ function clean(value, { lines = false } = {}) {
   return s.trim();
 }
 
+// A post is known by its path: /blog/name/ is photography, /name/ is Print Lab.
+const PHOTO = /^\/blog\/[a-z0-9-]{1,100}\/$/;
+const siteOf = (post, env) => (PHOTO.test(post) ? env.PHOTO_ORIGIN : env.ALLOWED_ORIGIN);
+
 function cleanPost(value) {
-  if (typeof value !== "string" || !/^\/[a-z0-9-]{1,100}\/$/.test(value)) {
+  if (typeof value !== "string" || !(PHOTO.test(value) || /^\/[a-z0-9-]{1,100}\/$/.test(value))) {
     throw new Problem(400, "Unknown post.");
   }
   return value;
@@ -122,22 +127,24 @@ async function tidyUp(db) {
 
 // ---------- Public ----------
 
-async function listPublic(url, db) {
+async function listPublic(url, db, cors) {
   const post = cleanPost(url.searchParams.get("post"));
   const { results } = await db.prepare(
     "SELECT id, name, body, reply, created FROM comments WHERE status = 'published' AND post = ? ORDER BY created LIMIT 500"
   ).bind(post).all();
-  return json({ comments: results });
+  return json({ comments: results }, 200, cors);
 }
 
-async function addComment(request, db) {
+async function addComment(request, env) {
+  const db = env.DB;
   const data = await readJson(request);
   const post = cleanPost(data.post);
+  if (request.headers.get("origin") !== siteOf(post, env)) throw new Problem(403, "Wrong origin.");
   const name = clean(data.name);
   const body = clean(data.body, { lines: true });
 
   // "website" is a hidden box people never see. Only bots fill it in.
-  if (data.website) return json({ ok: true });
+  if (data.website) return;
 
   if (!name) throw new Problem(400, "Please add a name. A nickname is fine.");
   if (name.length > MAX_NAME) throw new Problem(400, `Please keep the name under ${MAX_NAME} characters.`);
@@ -157,7 +164,6 @@ async function addComment(request, db) {
   await addHit(db, who, "comment");
   await db.prepare("INSERT INTO comments (post, name, body, created) VALUES (?, ?, ?, ?)")
     .bind(post, name, body, Date.now()).run();
-  return json({ ok: true });
 }
 
 // ---------- Moderation ----------
@@ -217,10 +223,13 @@ async function moderate(url, request, env) {
     ]);
     const count = (s) => counts.results.find((r) => r.status === s)?.n || 0;
     return json({
-      site: env.ALLOWED_ORIGIN,
       waiting: count("waiting"),
       published: count("published"),
-      comments: list.results,
+      comments: list.results.map((c) => ({
+        ...c,
+        blog: PHOTO.test(c.post) ? "Photography" : "Print Lab",
+        url: siteOf(c.post, env) + c.post,
+      })),
     });
   }
 
@@ -255,8 +264,10 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const isPublic = url.pathname === "/comments";
+    const origin = request.headers.get("origin");
+    const allowed = [env.ALLOWED_ORIGIN, env.PHOTO_ORIGIN].includes(origin);
     const cors = isPublic
-      ? { "access-control-allow-origin": env.ALLOWED_ORIGIN, vary: "Origin" }
+      ? { ...(allowed && { "access-control-allow-origin": origin }), vary: "Origin" }
       : {};
     try {
       if (isPublic && request.method === "OPTIONS") {
@@ -272,18 +283,14 @@ export default {
 
       if (isPublic && request.method === "GET") {
         await prepare(env.DB);
-        const res = await listPublic(url, env.DB);
-        res.headers.set("access-control-allow-origin", cors["access-control-allow-origin"]);
-        res.headers.set("vary", "Origin");
-        return res;
+        return await listPublic(url, env.DB, cors);
       }
       if (isPublic && request.method === "POST") {
-        if (request.headers.get("origin") !== env.ALLOWED_ORIGIN) throw new Problem(403, "Wrong origin.");
+        if (!allowed) throw new Problem(403, "Wrong origin.");
         await prepare(env.DB);
-        const res = await addComment(request, env.DB);
+        await addComment(request, env);
         ctx.waitUntil(tidyUp(env.DB));
-        res.headers.set("access-control-allow-origin", cors["access-control-allow-origin"]);
-        return res;
+        return json({ ok: true }, 200, cors);
       }
       if (url.pathname.startsWith("/moderate/api/")) {
         await prepare(env.DB);
@@ -326,7 +333,7 @@ const PAGE = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Print Lab comments</title>
+<title>Blog comments</title>
 <style nonce="NONCE">
 :root { --bg: #f3efe6; --card: #fffdf8; --ink: #1d2430; --muted: #555e6c; --line: #1d2430; --accent: #ff6b3d; --bad: #b3261e; }
 @media (prefers-color-scheme: dark) { :root { --bg: #11151c; --card: #1a202a; --ink: #ecebe6; --muted: #a3abb8; --line: #3b4554; --bad: #ff9a8f; } }
@@ -360,7 +367,7 @@ textarea { min-height: 64px; resize: vertical; }
 </head>
 <body>
 <main>
-  <header><h1>Print Lab comments</h1><button class="plain" id="signout" hidden>Sign out</button></header>
+  <header><h1>Blog comments</h1><button class="plain" id="signout" hidden>Sign out</button></header>
   <p id="error" role="alert" hidden></p>
   <form id="signin" hidden>
     <label>Password<input type="password" id="password" autocomplete="current-password" required></label>
@@ -408,10 +415,10 @@ async function run(work) {
   }
 }
 
-function card(c, site) {
+function card(c) {
   const box = el("article");
   const when = new Date(c.created).toLocaleString("en-AU", { dateStyle: "medium", timeStyle: "short" });
-  const link = el("a", { href: site + c.post, target: "_blank", rel: "noopener", textContent: c.post.replaceAll("/", "").replaceAll("-", " ") });
+  const link = el("a", { href: c.url, target: "_blank", rel: "noopener", textContent: c.blog + ": " + c.post.split("/").at(-2).replaceAll("-", " ") });
   link.style.color = "inherit";
   box.append(el("p", { className: "meta" }, el("strong", { textContent: c.name }), " on ", link, " · " + when));
   box.append(el("p", { className: "body", textContent: c.body }));
@@ -453,7 +460,7 @@ async function load() {
     b.setAttribute("aria-pressed", b.dataset.tab === tab);
   }
   $("list").replaceChildren(...(data.comments.length
-    ? data.comments.map((c) => card(c, data.site))
+    ? data.comments.map(card)
     : [el("p", { className: "note", textContent: tab === "waiting" ? "Nothing waiting. All caught up." : "Nothing published yet." })]));
 }
 
