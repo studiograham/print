@@ -9,7 +9,7 @@ colour: "#19b3a6"
 card_image: /assets/photos/shop-highland-cow.jpg
 summary: My daughter's print shop has a website, 37 startled characters and a logo. It took less than a week.
 ---
-My daughter has a shop. It's called [Little Layers by Murphy](https://shop.studiograham.net/), and it's for family, friends and our school community. Everything in it comes off the three printers in our garage.
+My daughter has a shop. It's called [Little Layers by Murphy](https://littlelayers.studiograham.net/), and it's for family, friends and our school community. Everything in it comes off the three printers in our garage.
 
 Here's how the website came together.
 
@@ -66,7 +66,7 @@ The last piece was a logo. The idea started as a ChatGPT mock-up, which was then
 
 There's a matching business card design too, so Murphy can hand them out to her friends.
 
-You can see the whole gang in [the collection](https://shop.studiograham.net/goofy-eyes/).
+You can see the whole gang in [the collection](https://littlelayers.studiograham.net/goofy-eyes/).
 
 <div class="callout">
 <span class="callout-label">Lesson 16</span>

@@ -29,7 +29,7 @@ I'm Luke. I take photos over at [studiograham.net](https://www.studiograham.net/
 
 ## Little Layers by Murphy
 
-My daughter has her own shop too. [Little Layers by Murphy](https://shop.studiograham.net/) is where she sells her prints to family, friends and our school community.
+My daughter has her own shop too. [Little Layers by Murphy](https://littlelayers.studiograham.net/) is where she sells her prints to family, friends and our school community.
 
 ## Why the names?
 
